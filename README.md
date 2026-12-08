@@ -14,11 +14,11 @@ Vector versions are available as [architecture.pdf](figures/architecture.pdf) an
 
 ## Installation
 
-Use Python 3.12 and install the dependencies.
+Create and activate the environment, then install the dependencies from the repository root.
 
 ~~~bash
-python -m venv .venv
-source .venv/bin/activate
+conda create -n prx-net python=3.12 -y
+conda activate prx-net
 pip install -r requirements.txt
 ~~~
 
