@@ -1,0 +1,36 @@
+{
+  "variant": "A4.2",
+  "region": "02_TEN_Tennessee",
+  "origin": "new fixed-configuration training",
+  "parameters": {
+    "input_dim": 1174,
+    "output_dim": 6,
+    "n_prototypes": 3,
+    "top_k": 1,
+    "n_layers": 5,
+    "hidden_dim": 384,
+    "ridge": 58.96687273440142,
+    "activation": "gelu",
+    "input_scale": 0.2017769404103699,
+    "boosting_factor": 0.2872875705505775,
+    "router_temperature": 0.9967208173968829,
+    "router_max_iter": 60,
+    "global_weight": 0.6584042578610672,
+    "skip_mode": "sc",
+    "aggregation": "median",
+    "seed": 543
+  },
+  "feature_params": {
+    "use_flat": true,
+    "use_mean": false,
+    "use_std": true,
+    "use_minmax": false,
+    "use_last": false,
+    "use_slope": true,
+    "fft_top_k": 16,
+    "use_cyclic": false
+  },
+  "validation_RMSE": 1016.261909722622,
+  "fit_seconds": 26.346229791641235,
+  "checkpoint_sha256": "bce13a7f11faf3f3dab42669420d32ec1aa195bc1518366acfd553c7a7241e9e"
+}

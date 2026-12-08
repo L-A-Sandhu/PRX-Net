@@ -1,0 +1,27 @@
+\begin{table}[h!]
+\centering
+\begingroup
+\color{revisionblue}
+\caption{Ablation performance on the Southeast dataset.}
+\label{tab_se_ablation_metrics}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & RMSE \hlg{$\downarrow$} & MAE \hlg{$\downarrow$} & MAPE (\%) \hlg{$\downarrow$} & $R^2$ \hlg{$\uparrow$} & NRMSE (\%) \hlg{$\downarrow$} & NMAE (\%) \hlg{$\downarrow$} \\
+\midrule
+A6 & \textbf{757.40} & \textbf{565.23} & \textbf{2.08} & \textbf{0.9827} & \textbf{2.83} & \textbf{2.11} \\
+A5 & 770.34 & 574.01 & 2.11 & 0.9821 & 2.88 & 2.14 \\
+A4.3 & 822.76 & 610.07 & 2.23 & 0.9796 & 3.07 & 2.28 \\
+A4.1 & 824.18 & 610.57 & 2.24 & 0.9795 & 3.08 & 2.28 \\
+A4.2 & 825.53 & 611.01 & 2.24 & 0.9794 & 3.08 & 2.28 \\
+A3 & 858.44 & 628.19 & 2.30 & 0.9778 & 3.21 & 2.35 \\
+A2 & 884.99 & 645.69 & 2.36 & 0.9764 & 3.31 & 2.41 \\
+A1 & 882.00 & 642.82 & 2.36 & 0.9765 & 3.29 & 2.40 \\
+\bottomrule
+\end{tabular}%
+}
+\endgroup
+\end{table}

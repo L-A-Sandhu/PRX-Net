@@ -1,0 +1,33 @@
+{
+    "Variant": "A1",
+    "Model variant": "edRVFL backbone",
+    "Purpose": "Base random-vector forecasting block",
+    "feature_params": {
+        "use_flat": true,
+        "use_mean": false,
+        "use_std": false,
+        "use_minmax": false,
+        "use_last": false,
+        "use_slope": false,
+        "fft_top_k": 0,
+        "use_cyclic": false
+    },
+    "base_params": {
+        "n_prototypes": 1,
+        "top_k": 1,
+        "n_layers": 5,
+        "hidden_dim": 384,
+        "ridge": 58.96687273440142,
+        "activation": "gelu",
+        "input_scale": 0.2017769404103699,
+        "boosting_factor": 1.0,
+        "router_temperature": 1.0,
+        "router_max_iter": 60,
+        "global_weight": 1.0,
+        "skip_mode": "sc",
+        "aggregation": "median"
+    },
+    "uses_lstm_residual": false,
+    "uses_recoverable_hedge": false,
+    "feature_dim": 1056
+}

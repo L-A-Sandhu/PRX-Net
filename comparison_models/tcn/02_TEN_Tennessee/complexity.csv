@@ -1,0 +1,2 @@
+model,dataset,checkpoint,input_shape,output_horizon,total_parameters,trainable_parameters,nontrainable_parameters,hook_estimated_flops_per_forward,profiler_flops_per_forward,reported_flops_per_forward,reported_mflops_per_forward,reported_gflops_per_forward,note
+tcn,02_TEN_Tennessee,Results/SOTA_SeqModels/tcn/02_TEN_Tennessee/model.pt,"[1, 96, 11]",6,49414,49414,0,9417600,16896,16896,0.016896,1.6896e-05,"FLOPs are for one forward pass with batch_size argument. Hook estimate covers Linear, Conv1d, and LSTM; profiler captures supported Torch ops when available."

@@ -1,0 +1,360 @@
+{
+  "protocol": {
+    "purpose": "fixed-configuration A4 evaluation",
+    "base_source": "fitted backbone actually used by A5/full PRX-Net",
+    "regions": [
+      "02_TEN_Tennessee",
+      "03_CENT_Central",
+      "05_SE_Southeast"
+    ],
+    "regional_seeds": {
+      "02_TEN_Tennessee": 543,
+      "03_CENT_Central": 644,
+      "05_SE_Southeast": 846
+    },
+    "variant_definitions": {
+      "A4.1": "RSC active; boosting_factor=1",
+      "A4.2": "boosting active; skip_mode=sc",
+      "A4.3": "RSC and boosting active; reuse original full-model backbone"
+    },
+    "relative_error_tolerance": 0.02,
+    "R2_absolute_tolerance": 0.001,
+    "test_data_used_for_training_or_selection": false
+  },
+  "comparisons": [
+    {
+      "variant": "A4.1",
+      "region": "02_TEN_Tennessee",
+      "metrics": {
+        "RMSE": 588.3650051855723,
+        "MAE": 433.8160365172498,
+        "MAPE_percent": 2.3197113158667704,
+        "R2": 0.9782747860004505,
+        "NRMSE_percent": 3.240557716186258,
+        "NMAE_percent": 2.3893431664888323
+      },
+      "paper_metrics": {
+        "RMSE": 589.6608261560573,
+        "MAE": 435.1700868693242,
+        "MAPE_percent": 2.325005989175595,
+        "R2": 0.9781789849628282,
+        "NRMSE_percent": 3.247694752902738,
+        "NMAE_percent": 2.396800915127597
+      },
+      "differences": {
+        "RMSE": -1.2958209704850105,
+        "MAE": -1.3540503520744096,
+        "MAPE_percent": -0.0052946733088248266,
+        "R2": 0.00009580103762230063,
+        "NRMSE_percent": -0.007137036716479805,
+        "NMAE_percent": -0.007457748638764805
+      },
+      "relative_differences": {
+        "RMSE": 0.0021975700487555597,
+        "MAE": 0.0031115428034487417,
+        "MAPE_percent": 0.0022772729762740185,
+        "NRMSE_percent": 0.002197570048755609,
+        "NMAE_percent": 0.0031115428034488137
+      },
+      "within_tolerance": true,
+      "origin": "new fixed-configuration training"
+    },
+    {
+      "variant": "A4.2",
+      "region": "02_TEN_Tennessee",
+      "metrics": {
+        "RMSE": 590.9636871730518,
+        "MAE": 435.07217893057526,
+        "MAPE_percent": 2.3275621150633485,
+        "R2": 0.9780824509674276,
+        "NRMSE_percent": 3.2548705643200195,
+        "NMAE_percent": 2.3962616642823007
+      },
+      "paper_metrics": {
+        "RMSE": 591.1465230842504,
+        "MAE": 435.74052193885433,
+        "MAPE_percent": 2.331450399043488,
+        "R2": 0.9780688869023615,
+        "NRMSE_percent": 3.25587757581392,
+        "NMAE_percent": 2.399942719534482
+      },
+      "differences": {
+        "RMSE": -0.18283591119859466,
+        "MAE": -0.6683430082790665,
+        "MAPE_percent": -0.0038882839801392954,
+        "R2": 0.000013564065066140607,
+        "NRMSE_percent": -0.0010070114939004782,
+        "NMAE_percent": -0.00368105525218132
+      },
+      "relative_differences": {
+        "RMSE": 0.0003092903435254356,
+        "MAE": 0.0015338096289627438,
+        "MAPE_percent": 0.0016677532499659962,
+        "NRMSE_percent": 0.0003092903435255057,
+        "NMAE_percent": 0.0015338096289628678
+      },
+      "within_tolerance": true,
+      "origin": "new fixed-configuration training"
+    },
+    {
+      "variant": "A4.3",
+      "region": "02_TEN_Tennessee",
+      "metrics": {
+        "RMSE": 590.9499581551147,
+        "MAE": 435.0652995144185,
+        "MAPE_percent": 2.327522342097835,
+        "R2": 0.97808346931402,
+        "NRMSE_percent": 3.254794948546445,
+        "NMAE_percent": 2.396223774290692
+      },
+      "paper_metrics": {
+        "RMSE": 588.661640854324,
+        "MAE": 435.0408472829917,
+        "MAPE_percent": 2.321015092075982,
+        "R2": 0.9782528740992325,
+        "NRMSE_percent": 3.242191506430065,
+        "NMAE_percent": 2.396089097913732
+      },
+      "differences": {
+        "RMSE": 2.288317300790709,
+        "MAE": 0.024452231426778326,
+        "MAPE_percent": 0.006507250021853039,
+        "R2": -0.00016940478521243474,
+        "NRMSE_percent": 0.01260344211637987,
+        "NMAE_percent": 0.00013467637695985246
+      },
+      "relative_differences": {
+        "RMSE": 0.0038873219214176696,
+        "MAE": 0.00005620674835361444,
+        "MAPE_percent": 0.00280362245125807,
+        "NRMSE_percent": 0.003887321921417701,
+        "NMAE_percent": 0.00005620674835385495
+      },
+      "within_tolerance": true,
+      "origin": "existing full-model backbone"
+    },
+    {
+      "variant": "A4.1",
+      "region": "03_CENT_Central",
+      "metrics": {
+        "RMSE": 974.8910939046592,
+        "MAE": 658.0063979553875,
+        "MAPE_percent": 1.9539580687877873,
+        "R2": 0.9751766531954927,
+        "NRMSE_percent": 3.1222124189074076,
+        "NMAE_percent": 2.107348974938689
+      },
+      "paper_metrics": {
+        "RMSE": 961.2056430532123,
+        "MAE": 651.4651816711742,
+        "MAPE_percent": 1.9433255013789514,
+        "R2": 0.9758686981254748,
+        "NRMSE_percent": 3.0783830261948375,
+        "NMAE_percent": 2.086399899862486
+      },
+      "differences": {
+        "RMSE": 13.685450851446944,
+        "MAE": 6.541216284213306,
+        "MAPE_percent": 0.010632567408835891,
+        "R2": -0.0006920449299820941,
+        "NRMSE_percent": 0.04382939271257014,
+        "NMAE_percent": 0.020949075076202917
+      },
+      "relative_differences": {
+        "RMSE": 0.014237797031627829,
+        "MAE": 0.010040776496194961,
+        "MAPE_percent": 0.00547132603431139,
+        "NRMSE_percent": 0.01423779703162776,
+        "NMAE_percent": 0.01004077649619503
+      },
+      "within_tolerance": true,
+      "origin": "new fixed-configuration training"
+    },
+    {
+      "variant": "A4.2",
+      "region": "03_CENT_Central",
+      "metrics": {
+        "RMSE": 977.7877264898923,
+        "MAE": 659.6081326232709,
+        "MAPE_percent": 1.9593658093709208,
+        "R2": 0.9750289219509136,
+        "NRMSE_percent": 3.131489252275947,
+        "NMAE_percent": 2.112478733434923
+      },
+      "paper_metrics": {
+        "RMSE": 963.7978084546793,
+        "MAE": 653.6496537501447,
+        "MAPE_percent": 1.9500020266278113,
+        "R2": 0.975738368738906,
+        "NRMSE_percent": 3.0866847647776643,
+        "NMAE_percent": 2.0933959488533547
+      },
+      "differences": {
+        "RMSE": 13.989918035213009,
+        "MAE": 5.958478873126182,
+        "MAPE_percent": 0.00936378274310945,
+        "R2": -0.0007094467879923405,
+        "NRMSE_percent": 0.0448044874982827,
+        "NMAE_percent": 0.019082784581568202
+      },
+      "relative_differences": {
+        "RMSE": 0.014515407601563205,
+        "MAE": 0.009115707227780144,
+        "MAPE_percent": 0.0048019348776280404,
+        "NRMSE_percent": 0.014515407601563094,
+        "NMAE_percent": 0.009115707227780146
+      },
+      "within_tolerance": true,
+      "origin": "new fixed-configuration training"
+    },
+    {
+      "variant": "A4.3",
+      "region": "03_CENT_Central",
+      "metrics": {
+        "RMSE": 977.774923350278,
+        "MAE": 659.599139142793,
+        "MAPE_percent": 1.9593377950304667,
+        "R2": 0.9750295758885665,
+        "NRMSE_percent": 3.1314482485969157,
+        "NMAE_percent": 2.1124499306726316
+      },
+      "paper_metrics": {
+        "RMSE": 958.7222676020647,
+        "MAE": 649.4502267043031,
+        "MAPE_percent": 1.937002933552058,
+        "R2": 0.9759932285403027,
+        "NRMSE_percent": 3.0704297012307866,
+        "NMAE_percent": 2.079946750930838
+      },
+      "differences": {
+        "RMSE": 19.052655748213283,
+        "MAE": 10.148912438489901,
+        "MAPE_percent": 0.022334861478408685,
+        "R2": -0.0009636526517361466,
+        "NRMSE_percent": 0.061018547366129106,
+        "NMAE_percent": 0.03250317974179362
+      },
+      "relative_differences": {
+        "RMSE": 0.019872966751744874,
+        "MAE": 0.01562692877942552,
+        "MAPE_percent": 0.011530628628141117,
+        "NRMSE_percent": 0.019872966751744787,
+        "NMAE_percent": 0.015626928779425474
+      },
+      "within_tolerance": true,
+      "origin": "existing full-model backbone"
+    },
+    {
+      "variant": "A4.1",
+      "region": "05_SE_Southeast",
+      "metrics": {
+        "RMSE": 823.7742007385949,
+        "MAE": 610.0295760234538,
+        "MAPE_percent": 2.2349585568936203,
+        "R2": 0.9795189454074815,
+        "NRMSE_percent": 3.0771867308027567,
+        "NMAE_percent": 2.2787493406002897
+      },
+      "paper_metrics": {
+        "RMSE": 824.1838947592474,
+        "MAE": 610.5696268859584,
+        "MAPE_percent": 2.236369603217412,
+        "R2": 0.9794985683377269,
+        "NRMSE_percent": 3.0787171319769024,
+        "NMAE_percent": 2.280766686308091
+      },
+      "differences": {
+        "RMSE": -0.40969402065252325,
+        "MAE": -0.5400508625045859,
+        "MAPE_percent": -0.0014110463237915205,
+        "R2": 0.000020377069754662358,
+        "NRMSE_percent": -0.0015304011741457124,
+        "NMAE_percent": -0.0020173457078014323
+      },
+      "relative_differences": {
+        "RMSE": 0.0004970905440614064,
+        "MAE": 0.0008845033207088371,
+        "MAPE_percent": 0.000630953989788397,
+        "NRMSE_percent": 0.0004970905440614523,
+        "NMAE_percent": 0.0008845033207087648
+      },
+      "within_tolerance": true,
+      "origin": "new fixed-configuration training"
+    },
+    {
+      "variant": "A4.2",
+      "region": "05_SE_Southeast",
+      "metrics": {
+        "RMSE": 825.5018073717565,
+        "MAE": 610.961173298661,
+        "MAPE_percent": 2.239738003057723,
+        "R2": 0.9794329502202204,
+        "NRMSE_percent": 3.0836401596705767,
+        "NMAE_percent": 2.2822292975729033
+      },
+      "paper_metrics": {
+        "RMSE": 825.5341997564869,
+        "MAE": 611.0070254542572,
+        "MAPE_percent": 2.239830457375925,
+        "R2": 0.9794313361017428,
+        "NRMSE_percent": 3.083761160566674,
+        "NMAE_percent": 2.282400577086941
+      },
+      "differences": {
+        "RMSE": -0.0323923847304286,
+        "MAE": -0.04585215559620792,
+        "MAPE_percent": -0.00009245431820215089,
+        "R2": 0.0000016141184775442241,
+        "NRMSE_percent": -0.00012100089609745623,
+        "NMAE_percent": -0.00017127951403761443
+      },
+      "relative_differences": {
+        "RMSE": 0.00003923808939712442,
+        "MAE": 0.00007504358163822884,
+        "MAPE_percent": 0.000041277373426944916,
+        "NRMSE_percent": 0.000039238089397046893,
+        "NMAE_percent": 0.00007504358163816311
+      },
+      "within_tolerance": true,
+      "origin": "new fixed-configuration training"
+    },
+    {
+      "variant": "A4.3",
+      "region": "05_SE_Southeast",
+      "metrics": {
+        "RMSE": 825.493163541466,
+        "MAE": 610.9571072475246,
+        "MAPE_percent": 2.2397124384653653,
+        "R2": 0.979433380933165,
+        "NRMSE_percent": 3.0836078708712313,
+        "NMAE_percent": 2.282214108946466
+      },
+      "paper_metrics": {
+        "RMSE": 822.761111908803,
+        "MAE": 610.0739358105901,
+        "MAPE_percent": 2.233105741304552,
+        "R2": 0.9795692901957265,
+        "NRMSE_percent": 3.0734023642841586,
+        "NMAE_percent": 2.2789150454114315
+      },
+      "differences": {
+        "RMSE": 2.7320516326630013,
+        "MAE": 0.8831714369345036,
+        "MAPE_percent": 0.006606697160813191,
+        "R2": -0.00013590926256146219,
+        "NRMSE_percent": 0.010205506587072755,
+        "NMAE_percent": 0.0032990635350342856
+      },
+      "relative_differences": {
+        "RMSE": 0.0033205891638760747,
+        "MAE": 0.0014476465639546715,
+        "MAPE_percent": 0.002958524103275845,
+        "NRMSE_percent": 0.003320589163875967,
+        "NMAE_percent": 0.0014476465639545937
+      },
+      "within_tolerance": true,
+      "origin": "existing full-model backbone"
+    }
+  ],
+  "all_within_tolerance": true
+}

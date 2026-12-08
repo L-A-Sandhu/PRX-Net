@@ -1,0 +1,3 @@
+model_key,Model,Parameters,Trainable,FLOPs,MFLOPs,Complexity_note
+edrvfl,edRVFL,3102912,0,6205854,6.205854,"Analytical forward-pass estimate, feature_dim=1056, layers=5, hidden=384"
+prx-net,PRX-Net,4147942,19846,11996007,11.996007,"Analytical forward-pass estimate, feature_dim=1056, T=96, F=11, H=6"

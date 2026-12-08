@@ -1,0 +1,22 @@
+\begin{table}[h!]
+\centering
+\caption{SOTA performance on the Central dataset.}
+\label{tab_cent_sota_metrics}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & RMSE \hlg{$\downarrow$} & MAE \hlg{$\downarrow$} & MAPE (\%) \hlg{$\downarrow$} & $R^2$ \hlg{$\uparrow$} & NRMSE (\%) \hlg{$\downarrow$} & NMAE (\%) \hlg{$\downarrow$} \\
+\midrule
+PRX-Net & \textbf{947.85} & \textbf{636.87} & \textbf{1.89} & \textbf{0.9765} & \textbf{3.04} & \textbf{2.04} \\
+iTransformer \hlg{[22]} & 958.72 & 669.59 & 1.97 & 0.9760 & 3.07 & 2.14 \\
+PatchTST \hlg{[21]} & 1029.68 & 673.31 & 1.98 & 0.9723 & 3.30 & 2.16 \\
+edRVFL \hlg{[24]} & 1015.57 & 679.20 & 2.01 & 0.9731 & 3.25 & 2.18 \\
+LSTM \hlg{[35]} & 1199.38 & 916.10 & 2.73 & 0.9624 & 3.84 & 2.93 \\
+TCN \hlg{[20]} & 1756.68 & 1272.26 & 3.72 & 0.9194 & 5.63 & 4.07 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

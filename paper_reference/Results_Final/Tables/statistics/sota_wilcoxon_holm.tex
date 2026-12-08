@@ -1,0 +1,21 @@
+\begin{table}[h!]
+\centering
+\caption{Wilcoxon signed-rank test with Holm correction for representative baselines against PRX-Net.}
+\label{tab_sota_wilcoxon_holm}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & Pairs & $\Delta$RMSE & $p_{\mathrm{Holm}}$ RMSE & $\Delta$MAE & $p_{\mathrm{Holm}}$ MAE & $p_{\mathrm{Holm}}$ $R^2$ \\
+\midrule
+LSTM \hlg{\cite{hochreiter1997lstm}} & 18 & 396.34 & 3.81e-05 & 336.08 & 3.81e-05 & 3.81e-05 \\
+PatchTST \hlg{\cite{nie2023patchtst}} & 18 & 84.76 & 0.0002 & 49.65 & 0.0021 & 0.0002 \\
+TCN \hlg{\cite{bai2018tcn}} & 18 & 604.41 & 3.81e-05 & 490.25 & 3.81e-05 & 3.81e-05 \\
+edRVFL \hlg{\cite{shi2021edrvfl}} & 18 & 97.74 & 3.81e-05 & 70.16 & 3.81e-05 & 3.81e-05 \\
+iTransformer \hlg{\cite{liu2024itransformer}} & 18 & 24.99 & 0.0139 & 26.19 & 0.0104 & 0.0208 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

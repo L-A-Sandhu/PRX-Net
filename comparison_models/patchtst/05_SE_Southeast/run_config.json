@@ -1,0 +1,42 @@
+{
+    "model": "patchtst",
+    "dataset": "05_SE_Southeast",
+    "best_global_params": {
+        "d_model": 64,
+        "n_heads": 8,
+        "ff_mult": 4,
+        "e_layers": 1,
+        "dropout": 0.0,
+        "activation": "gelu",
+        "factor": 3,
+        "no_zero_norm": false,
+        "no_skip": false,
+        "patch_len": 24,
+        "stride": 4,
+        "lr": 0.0013524612562098156,
+        "weight_decay": 2.2776510574279767e-07,
+        "batch_size": 256,
+        "d_ff": 256
+    },
+    "input_shape_train": [
+        5830,
+        96,
+        11
+    ],
+    "output_shape_train": [
+        5830,
+        6
+    ],
+    "fixed_optimizer": {
+        "lr": 0.0013524612562098156,
+        "weight_decay": 2.2776510574279767e-07,
+        "batch_size": 256,
+        "source": "proposed LSTM residual learner"
+    },
+    "normalization": {
+        "inputs_are_normalized": true,
+        "targets_are_normalized": true,
+        "metrics_are_denormalized": true,
+        "predictions_saved_as_normalized_and_denormalized_numpy": true
+    }
+}

@@ -1,0 +1,27 @@
+\begin{table}[h!]
+\centering
+\begingroup
+\color{revisionblue}
+\caption{Ablation performance on the Central dataset.}
+\label{tab_cent_ablation_metrics}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & RMSE \hlg{$\downarrow$} & MAE \hlg{$\downarrow$} & MAPE (\%) \hlg{$\downarrow$} & $R^2$ \hlg{$\uparrow$} & NRMSE (\%) \hlg{$\downarrow$} & NMAE (\%) \hlg{$\downarrow$} \\
+\midrule
+A6 & \textbf{947.85} & \textbf{636.87} & \textbf{1.89} & \textbf{0.9765} & \textbf{3.04} & \textbf{2.04} \\
+A5 & 953.14 & 640.97 & 1.91 & 0.9763 & 3.05 & 2.05 \\
+A4.3 & 958.72 & 649.45 & 1.94 & 0.9760 & 3.07 & 2.08 \\
+A4.1 & 961.21 & 651.47 & 1.94 & 0.9759 & 3.08 & 2.09 \\
+A4.2 & 963.80 & 653.65 & 1.95 & 0.9757 & 3.09 & 2.09 \\
+A3 & 992.33 & 673.28 & 2.00 & 0.9743 & 3.18 & 2.16 \\
+A2 & 1002.92 & 672.18 & 1.99 & 0.9737 & 3.21 & 2.15 \\
+A1 & 1015.57 & 679.20 & 2.01 & 0.9731 & 3.25 & 2.18 \\
+\bottomrule
+\end{tabular}%
+}
+\endgroup
+\end{table}

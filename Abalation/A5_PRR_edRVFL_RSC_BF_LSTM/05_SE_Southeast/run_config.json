@@ -1,0 +1,81 @@
+{
+    "Variant": "A5",
+    "Model variant": "PRR-edRVFL-RSC-BF-LSTM",
+    "Purpose": "Effect of residual direction and magnitude learning",
+    "feature_params": {
+        "use_flat": true,
+        "use_mean": false,
+        "use_std": true,
+        "use_minmax": false,
+        "use_last": false,
+        "use_slope": true,
+        "fft_top_k": 16,
+        "use_cyclic": false
+    },
+    "base_params": {
+        "n_prototypes": 3,
+        "top_k": 1,
+        "n_layers": 5,
+        "hidden_dim": 384,
+        "ridge": 58.96687273440142,
+        "activation": "gelu",
+        "input_scale": 0.2017769404103699,
+        "boosting_factor": 0.2872875705505775,
+        "router_temperature": 0.9967208173968829,
+        "router_max_iter": 60,
+        "global_weight": 0.6584042578610672,
+        "skip_mode": "rsc",
+        "aggregation": "median"
+    },
+    "lstm_params": {
+        "lstm_layers": 1,
+        "lstm_dropout": 0.0,
+        "lr": 0.0013524612562098156,
+        "weight_decay": 2.2776510574279767e-07,
+        "batch_size": 256,
+        "direction_loss_weight": 0.0,
+        "magnitude_loss_weight": 0.03,
+        "hedge_eta": 2.0,
+        "hedge_loss_power": 1.5,
+        "residual_candidate_scale": 0.5,
+        "hedge_prior_mix": 0.003,
+        "lstm_units_l1": 128,
+        "lstm_activation_l1": "identity",
+        "lstm_units_l2": 0,
+        "lstm_activation_l2": "identity",
+        "lstm_units_l3": 0,
+        "lstm_activation_l3": "identity"
+    },
+    "uses_lstm_residual": true,
+    "uses_recoverable_hedge": false,
+    "fixed_lstm_gamma": 1.0,
+    "candidate_scale": 0.5,
+    "feature_dim": 1174,
+    "input_shapes": {
+        "X_train": [
+            5830,
+            96,
+            11
+        ],
+        "X_val": [
+            714,
+            96,
+            11
+        ],
+        "X_test": [
+            715,
+            96,
+            11
+        ],
+        "Y_train": [
+            5830,
+            6
+        ]
+    },
+    "normalization": {
+        "training_inputs_are_normalized": true,
+        "residual_targets_are_normalized": true,
+        "metrics_are_denormalized": true,
+        "predictions_saved_as_normalized_and_denormalized_numpy": true
+    }
+}

@@ -1,0 +1,36 @@
+{
+  "variant": "A4.3",
+  "region": "02_TEN_Tennessee",
+  "origin": "existing full-model backbone",
+  "parameters": {
+    "input_dim": 1174,
+    "output_dim": 6,
+    "n_prototypes": 3,
+    "top_k": 1,
+    "n_layers": 5,
+    "hidden_dim": 384,
+    "ridge": 58.96687273440142,
+    "activation": "gelu",
+    "input_scale": 0.2017769404103699,
+    "boosting_factor": 0.2872875705505775,
+    "router_temperature": 0.9967208173968829,
+    "router_max_iter": 60,
+    "global_weight": 0.6584042578610672,
+    "skip_mode": "rsc",
+    "aggregation": "median",
+    "seed": 543
+  },
+  "feature_params": {
+    "use_flat": true,
+    "use_mean": false,
+    "use_std": true,
+    "use_minmax": false,
+    "use_last": false,
+    "use_slope": true,
+    "fft_top_k": 16,
+    "use_cyclic": false
+  },
+  "validation_RMSE": 1016.2672777141082,
+  "fit_seconds": 0.5862166881561279,
+  "checkpoint_sha256": "948e97e03d544ba4b74034963bacd3c8344e0d17950cf32361780825a4b788ee"
+}

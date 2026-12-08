@@ -1,0 +1,20 @@
+{
+    "model": "tcn",
+    "dataset": "05_SE_Southeast",
+    "checkpoint": "Results/SOTA_SeqModels/tcn/05_SE_Southeast/model.pt",
+    "input_shape": [
+        1,
+        96,
+        11
+    ],
+    "output_horizon": 6,
+    "total_parameters": 49414,
+    "trainable_parameters": 49414,
+    "nontrainable_parameters": 0,
+    "hook_estimated_flops_per_forward": 9417600,
+    "profiler_flops_per_forward": 16896,
+    "reported_flops_per_forward": 16896,
+    "reported_mflops_per_forward": 0.016896,
+    "reported_gflops_per_forward": 1.6896e-05,
+    "note": "FLOPs are for one forward pass with batch_size argument. Hook estimate covers Linear, Conv1d, and LSTM; profiler captures supported Torch ops when available."
+}

@@ -1,0 +1,36 @@
+{
+  "variant": "A4.3",
+  "region": "05_SE_Southeast",
+  "origin": "existing full-model backbone",
+  "parameters": {
+    "input_dim": 1174,
+    "output_dim": 6,
+    "n_prototypes": 3,
+    "top_k": 1,
+    "n_layers": 5,
+    "hidden_dim": 384,
+    "ridge": 58.96687273440142,
+    "activation": "gelu",
+    "input_scale": 0.2017769404103699,
+    "boosting_factor": 0.2872875705505775,
+    "router_temperature": 0.9967208173968829,
+    "router_max_iter": 60,
+    "global_weight": 0.6584042578610672,
+    "skip_mode": "rsc",
+    "aggregation": "median",
+    "seed": 846
+  },
+  "feature_params": {
+    "use_flat": true,
+    "use_mean": false,
+    "use_std": true,
+    "use_minmax": false,
+    "use_last": false,
+    "use_slope": true,
+    "fft_top_k": 16,
+    "use_cyclic": false
+  },
+  "validation_RMSE": 1392.236919000824,
+  "fit_seconds": 0.5795283317565918,
+  "checkpoint_sha256": "e1251a019aa95b889b140b2bb0d09ef1c3951f5440d3bb00d9341e2bab0dd3d4"
+}

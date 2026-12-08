@@ -1,0 +1,22 @@
+\begin{table}[h!]
+\centering
+\caption{SOTA performance on the Tennessee dataset.}
+\label{tab_ten_sota_metrics}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & RMSE \hlg{$\downarrow$} & MAE \hlg{$\downarrow$} & MAPE (\%) \hlg{$\downarrow$} & $R^2$ \hlg{$\uparrow$} & NRMSE (\%) \hlg{$\downarrow$} & NMAE (\%) \hlg{$\downarrow$} \\
+\midrule
+PRX-Net & \textbf{517.21} & \textbf{384.57} & \textbf{2.07} & \textbf{0.9832} & \textbf{2.85} & \textbf{2.12} \\
+iTransformer \hlg{[22]} & 561.40 & 423.90 & 2.20 & 0.9802 & 3.09 & 2.33 \\
+PatchTST \hlg{[21]} & 647.51 & 462.27 & 2.45 & 0.9737 & 3.57 & 2.55 \\
+edRVFL \hlg{[24]} & 654.39 & 475.14 & 2.52 & 0.9731 & 3.60 & 2.62 \\
+LSTM \hlg{[35]} & 834.50 & 661.20 & 3.47 & 0.9563 & 4.60 & 3.64 \\
+TCN \hlg{[20]} & 785.32 & 601.46 & 3.22 & 0.9613 & 4.33 & 3.31 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

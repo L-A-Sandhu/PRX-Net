@@ -1,0 +1,22 @@
+\begin{table}[h!]
+\centering
+\caption{SOTA performance on the Southeast dataset.}
+\label{tab_se_sota_metrics}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & RMSE \hlg{$\downarrow$} & MAE \hlg{$\downarrow$} & MAPE (\%) \hlg{$\downarrow$} & $R^2$ \hlg{$\uparrow$} & NRMSE (\%) \hlg{$\downarrow$} & NMAE (\%) \hlg{$\downarrow$} \\
+\midrule
+PRX-Net & \textbf{757.40} & \textbf{565.23} & \textbf{2.08} & \textbf{0.9827} & \textbf{2.83} & \textbf{2.11} \\
+iTransformer \hlg{[22]} & 759.04 & 571.77 & 2.10 & 0.9826 & 2.84 & 2.14 \\
+PatchTST \hlg{[21]} & 839.48 & 600.03 & 2.19 & 0.9787 & 3.14 & 2.24 \\
+edRVFL \hlg{[24]} & 882.00 & 642.82 & 2.36 & 0.9765 & 3.29 & 2.40 \\
+LSTM \hlg{[35]} & 1313.56 & 1017.61 & 3.61 & 0.9479 & 4.91 & 3.80 \\
+TCN \hlg{[20]} & 1598.01 & 1183.70 & 4.22 & 0.9229 & 5.97 & 4.42 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

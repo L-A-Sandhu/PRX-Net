@@ -1,0 +1,22 @@
+{
+  "purpose": "fixed-configuration A4 evaluation",
+  "base_source": "fitted backbone actually used by A5/full PRX-Net",
+  "regions": [
+    "02_TEN_Tennessee",
+    "03_CENT_Central",
+    "05_SE_Southeast"
+  ],
+  "regional_seeds": {
+    "02_TEN_Tennessee": 543,
+    "03_CENT_Central": 644,
+    "05_SE_Southeast": 846
+  },
+  "variant_definitions": {
+    "A4.1": "RSC active; boosting_factor=1",
+    "A4.2": "boosting active; skip_mode=sc",
+    "A4.3": "RSC and boosting active; reuse original full-model backbone"
+  },
+  "relative_error_tolerance": 0.02,
+  "R2_absolute_tolerance": 0.001,
+  "test_data_used_for_training_or_selection": false
+}

@@ -1,0 +1,22 @@
+\begin{table}[h!]
+\centering
+\caption{\hlg{Cross-dataset average performance, trainable-parameter count, and latency across TEN, CENT, and SE. Latency is measured per forecast window.}}
+\label{tab_sota_average_metrics}
+\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Model & RMSE \hlg{$\downarrow$} & MAE \hlg{$\downarrow$} & MAPE (\%) \hlg{$\downarrow$} & $R^2$ \hlg{$\uparrow$} & NRMSE (\%) \hlg{$\downarrow$} & NMAE (\%) \hlg{$\downarrow$} & \hlg{Trainable params $\downarrow$} & \hlg{Latency (ms) $\downarrow$} \\
+\midrule
+PRX-Net & \textbf{740.82} & \textbf{528.89} & \textbf{2.02} & \textbf{0.98} & \textbf{2.90} & \textbf{2.09} & \hlg{73.74K} & \hlg{0.45} \\
+iTransformer \hlg{\cite{liu2024itransformer}} & 759.72 & 555.09 & 2.09 & 0.98 & 3.00 & 2.20 & \hlg{211.72K} & \hlg{\textbf{0.04}} \\
+PatchTST \hlg{\cite{nie2023patchtst}} & 838.89 & 578.54 & 2.21 & 0.97 & 3.33 & 2.31 & \hlg{59.33K} & \hlg{0.59} \\
+edRVFL \hlg{\cite{shi2021edrvfl}} & 850.65 & 599.05 & 2.29 & 0.97 & 3.38 & 2.40 & \hlg{0} & \hlg{0.26} \\
+LSTM \hlg{\cite{hochreiter1997lstm}} & 1115.81 & 864.97 & 3.27 & 0.96 & 4.45 & 3.46 & \hlg{469.00K} & \hlg{0.54} \\
+TCN \hlg{\cite{bai2018tcn}} & 1380.00 & 1019.14 & 3.72 & 0.93 & 5.31 & 3.94 & \hlg{49.41K} & \hlg{0.08} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

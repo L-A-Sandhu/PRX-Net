@@ -1,0 +1,77 @@
+{
+    "04_NY_New-York": {
+        "Variant": "A6",
+        "Model variant": "PRR-edRVFL-RSC-BF-LSTM-ExpGate",
+        "dataset": "04_NY_New-York",
+        "best_params": {
+            "beta": 12.0,
+            "decay": 0.98,
+            "error_power": 1.5,
+            "candidate_scale": 1.25,
+            "prior_mix": 0.0
+        },
+        "selection": "validation NRMSE_percent",
+        "source_residual": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/04_NY_New-York",
+        "policy": "LSTM residual candidate with causal recoverable exponential previous-error confidence gate."
+    },
+    "01_CAL_California": {
+        "Variant": "A6",
+        "Model variant": "PRR-edRVFL-RSC-BF-LSTM-ExpGate",
+        "dataset": "01_CAL_California",
+        "best_params": {
+            "beta": 12.0,
+            "decay": 0.98,
+            "error_power": 1.0,
+            "candidate_scale": 1.25,
+            "prior_mix": 0.0
+        },
+        "selection": "validation NRMSE_percent",
+        "source_residual": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/01_CAL_California",
+        "policy": "LSTM residual candidate with causal recoverable exponential previous-error confidence gate."
+    },
+    "03_CENT_Central": {
+        "Variant": "A6",
+        "Model variant": "PRR-edRVFL-RSC-BF-LSTM-ExpGate",
+        "dataset": "03_CENT_Central",
+        "best_params": {
+            "beta": 12.0,
+            "decay": 0.8,
+            "error_power": 1.0,
+            "candidate_scale": 1.25,
+            "prior_mix": 0.0
+        },
+        "selection": "validation NRMSE_percent",
+        "source_residual": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central",
+        "policy": "LSTM residual candidate with causal recoverable exponential previous-error confidence gate."
+    },
+    "05_SE_Southeast": {
+        "Variant": "A6",
+        "Model variant": "PRR-edRVFL-RSC-BF-LSTM-ExpGate",
+        "dataset": "05_SE_Southeast",
+        "best_params": {
+            "beta": 12.0,
+            "decay": 0.85,
+            "error_power": 1.0,
+            "candidate_scale": 1.25,
+            "prior_mix": 0.0
+        },
+        "selection": "validation NRMSE_percent",
+        "source_residual": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast",
+        "policy": "LSTM residual candidate with causal recoverable exponential previous-error confidence gate."
+    },
+    "02_TEN_Tennessee": {
+        "Variant": "A6",
+        "Model variant": "PRR-edRVFL-RSC-BF-LSTM-ExpGate",
+        "dataset": "02_TEN_Tennessee",
+        "best_params": {
+            "beta": 12.0,
+            "decay": 0.9,
+            "error_power": 2.0,
+            "candidate_scale": 1.25,
+            "prior_mix": 0.0
+        },
+        "selection": "validation NRMSE_percent",
+        "source_residual": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee",
+        "policy": "LSTM residual candidate with causal recoverable exponential previous-error confidence gate."
+    }
+}

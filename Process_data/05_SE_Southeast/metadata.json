@@ -1,0 +1,109 @@
+{
+    "dataset_name": "05_SE_Southeast",
+    "source_csv": "data_final/05_SE_Southeast_Final_Load_Met.csv",
+    "target_column": "Load_Demand_MW",
+    "target_column_index_in_X": 5,
+    "input_columns": [
+        "Year",
+        "Month",
+        "Day",
+        "Hour",
+        "Minute",
+        "Load_Demand_MW",
+        "Temperature_C",
+        "Relative_Humidity_Percent",
+        "Wind_Speed_mps",
+        "Wind_Direction_deg",
+        "Air_Pressure_mbar"
+    ],
+    "column_map": {
+        "Year": 0,
+        "Month": 1,
+        "Day": 2,
+        "Hour": 3,
+        "Minute": 4,
+        "Load_Demand_MW": 5,
+        "Temperature_C": 6,
+        "Relative_Humidity_Percent": 7,
+        "Wind_Speed_mps": 8,
+        "Wind_Direction_deg": 9,
+        "Air_Pressure_mbar": 10
+    },
+    "windowing": {
+        "T_lookback": 96,
+        "H_horizon": 6,
+        "S_stride": 6,
+        "X_shape": "[num_samples, T, num_features]",
+        "Y_shape": "[num_samples, H, 1]"
+    },
+    "row_split": {
+        "total_rows": 43848,
+        "train_rows": 35078,
+        "val_rows": 4384,
+        "test_rows": 4386,
+        "train_ratio": 0.8,
+        "val_ratio": 0.1,
+        "test_ratio": 0.1,
+        "split_type": "chronological_row_split_before_windowing"
+    },
+    "normalization": {
+        "method": "z_score_using_training_rows_only",
+        "formula": "x_norm = (x - train_mean) / train_std",
+        "mean": {
+            "Year": 2021.4999714921032,
+            "Month": 6.520725240891727,
+            "Day": 15.723758481099264,
+            "Hour": 11.498004447231883,
+            "Minute": 30.0,
+            "Load_Demand_MW": 26770.36763783568,
+            "Temperature_C": 17.733881635212953,
+            "Relative_Humidity_Percent": 77.55862848509037,
+            "Wind_Speed_mps": 0.3159302126689093,
+            "Wind_Direction_deg": 192.9767090484064,
+            "Air_Pressure_mbar": 994.0702434574378
+        },
+        "variance": {
+            "Year": 1.252679741475914,
+            "Month": 11.900975903696668,
+            "Day": 77.49726950458555,
+            "Hour": 47.91400194741166,
+            "Minute": 0.0,
+            "Load_Demand_MW": 29920872.29970188,
+            "Temperature_C": 80.76947664281172,
+            "Relative_Humidity_Percent": 463.4696857265641,
+            "Wind_Speed_mps": 0.031141974946137567,
+            "Wind_Direction_deg": 9383.041392647601,
+            "Air_Pressure_mbar": 25.745108618532225
+        },
+        "std_used": {
+            "Year": 1.1192317639684437,
+            "Month": 3.449779109406379,
+            "Day": 8.803253347745114,
+            "Hour": 6.921994073055225,
+            "Minute": 1.0,
+            "Load_Demand_MW": 5469.997467979476,
+            "Temperature_C": 8.987184021862005,
+            "Relative_Humidity_Percent": 21.528346098262265,
+            "Wind_Speed_mps": 0.1764708897981125,
+            "Wind_Direction_deg": 96.86610032744996,
+            "Air_Pressure_mbar": 5.073963797518881
+        },
+        "target_mean": 26770.36763783568,
+        "target_variance": 29920872.29970188,
+        "target_std_used": 5469.997467979476,
+        "denormalize_target_formula": "y = y_norm * target_std_used + target_mean"
+    },
+    "missing_values": {
+        "missing_before_interpolation": 0,
+        "missing_after_interpolation": 0
+    },
+    "saved_files": {
+        "X_train": "X_train.npy",
+        "Y_train": "Y_train.npy",
+        "X_val": "X_val.npy",
+        "Y_val": "Y_val.npy",
+        "X_test": "X_test.npy",
+        "Y_test": "Y_test.npy",
+        "metadata": "metadata.json"
+    }
+}

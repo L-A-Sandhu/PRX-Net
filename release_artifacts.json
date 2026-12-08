@@ -1,0 +1,1561 @@
+{
+  "repository": "L-A-Sandhu/PRX-Net",
+  "tag": "v1.0.0",
+  "assets": [
+    {
+      "name": "PRX-Net-artifacts.tar.gz",
+      "bytes": 990084120,
+      "sha256": "7e111f4eec93ef7d11810f729bf3cf2d28b3aa360b6023b04a25f9295341afdf"
+    }
+  ],
+  "files": [
+    {
+      "path": "Process_data/02_TEN_Tennessee/X_test.npy",
+      "bytes": 3020288
+    },
+    {
+      "path": "Process_data/02_TEN_Tennessee/X_train.npy",
+      "bytes": 24626048
+    },
+    {
+      "path": "Process_data/02_TEN_Tennessee/X_val.npy",
+      "bytes": 3016064
+    },
+    {
+      "path": "Process_data/02_TEN_Tennessee/Y_test.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Process_data/02_TEN_Tennessee/Y_train.npy",
+      "bytes": 140048
+    },
+    {
+      "path": "Process_data/02_TEN_Tennessee/Y_val.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Process_data/03_CENT_Central/X_test.npy",
+      "bytes": 3020288
+    },
+    {
+      "path": "Process_data/03_CENT_Central/X_train.npy",
+      "bytes": 24626048
+    },
+    {
+      "path": "Process_data/03_CENT_Central/X_val.npy",
+      "bytes": 3016064
+    },
+    {
+      "path": "Process_data/03_CENT_Central/Y_test.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Process_data/03_CENT_Central/Y_train.npy",
+      "bytes": 140048
+    },
+    {
+      "path": "Process_data/03_CENT_Central/Y_val.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Process_data/05_SE_Southeast/X_test.npy",
+      "bytes": 3020288
+    },
+    {
+      "path": "Process_data/05_SE_Southeast/X_train.npy",
+      "bytes": 24626048
+    },
+    {
+      "path": "Process_data/05_SE_Southeast/X_val.npy",
+      "bytes": 3016064
+    },
+    {
+      "path": "Process_data/05_SE_Southeast/Y_test.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Process_data/05_SE_Southeast/Y_train.npy",
+      "bytes": 140048
+    },
+    {
+      "path": "Process_data/05_SE_Southeast/Y_val.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/edRVFL/02_TEN_Tennessee/edrvfl_model.pkl",
+      "bytes": 23776076
+    },
+    {
+      "path": "comparison_models/edRVFL/02_TEN_Tennessee/feature_mean.npy",
+      "bytes": 4352
+    },
+    {
+      "path": "comparison_models/edRVFL/02_TEN_Tennessee/feature_std.npy",
+      "bytes": 4352
+    },
+    {
+      "path": "comparison_models/edRVFL/02_TEN_Tennessee/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/edRVFL/02_TEN_Tennessee/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/edRVFL/02_TEN_Tennessee/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/edRVFL/02_TEN_Tennessee/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/edRVFL/02_TEN_Tennessee/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/edRVFL/02_TEN_Tennessee/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/edRVFL/03_CENT_Central/edrvfl_model.pkl",
+      "bytes": 23776078
+    },
+    {
+      "path": "comparison_models/edRVFL/03_CENT_Central/feature_mean.npy",
+      "bytes": 4352
+    },
+    {
+      "path": "comparison_models/edRVFL/03_CENT_Central/feature_std.npy",
+      "bytes": 4352
+    },
+    {
+      "path": "comparison_models/edRVFL/03_CENT_Central/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/edRVFL/03_CENT_Central/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/edRVFL/03_CENT_Central/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/edRVFL/03_CENT_Central/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/edRVFL/03_CENT_Central/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/edRVFL/03_CENT_Central/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/edRVFL/05_SE_Southeast/edrvfl_model.pkl",
+      "bytes": 23776078
+    },
+    {
+      "path": "comparison_models/edRVFL/05_SE_Southeast/feature_mean.npy",
+      "bytes": 4352
+    },
+    {
+      "path": "comparison_models/edRVFL/05_SE_Southeast/feature_std.npy",
+      "bytes": 4352
+    },
+    {
+      "path": "comparison_models/edRVFL/05_SE_Southeast/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/edRVFL/05_SE_Southeast/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/edRVFL/05_SE_Southeast/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/edRVFL/05_SE_Southeast/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/edRVFL/05_SE_Southeast/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/edRVFL/05_SE_Southeast/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/itransformer/02_TEN_Tennessee/model.pt",
+      "bytes": 854048
+    },
+    {
+      "path": "comparison_models/itransformer/02_TEN_Tennessee/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/itransformer/02_TEN_Tennessee/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/itransformer/02_TEN_Tennessee/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/itransformer/02_TEN_Tennessee/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/itransformer/02_TEN_Tennessee/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/itransformer/02_TEN_Tennessee/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/itransformer/03_CENT_Central/model.pt",
+      "bytes": 854048
+    },
+    {
+      "path": "comparison_models/itransformer/03_CENT_Central/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/itransformer/03_CENT_Central/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/itransformer/03_CENT_Central/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/itransformer/03_CENT_Central/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/itransformer/03_CENT_Central/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/itransformer/03_CENT_Central/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/itransformer/05_SE_Southeast/model.pt",
+      "bytes": 854048
+    },
+    {
+      "path": "comparison_models/itransformer/05_SE_Southeast/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/itransformer/05_SE_Southeast/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/itransformer/05_SE_Southeast/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/itransformer/05_SE_Southeast/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/itransformer/05_SE_Southeast/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/itransformer/05_SE_Southeast/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/lstm/02_TEN_Tennessee/model.pt",
+      "bytes": 1878720
+    },
+    {
+      "path": "comparison_models/lstm/02_TEN_Tennessee/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/lstm/02_TEN_Tennessee/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/lstm/02_TEN_Tennessee/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/lstm/02_TEN_Tennessee/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/lstm/02_TEN_Tennessee/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/lstm/02_TEN_Tennessee/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/lstm/03_CENT_Central/model.pt",
+      "bytes": 1878720
+    },
+    {
+      "path": "comparison_models/lstm/03_CENT_Central/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/lstm/03_CENT_Central/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/lstm/03_CENT_Central/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/lstm/03_CENT_Central/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/lstm/03_CENT_Central/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/lstm/03_CENT_Central/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/lstm/05_SE_Southeast/model.pt",
+      "bytes": 1878720
+    },
+    {
+      "path": "comparison_models/lstm/05_SE_Southeast/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/lstm/05_SE_Southeast/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/lstm/05_SE_Southeast/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/lstm/05_SE_Southeast/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/lstm/05_SE_Southeast/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/lstm/05_SE_Southeast/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/patchtst/02_TEN_Tennessee/model.pt",
+      "bytes": 1526161
+    },
+    {
+      "path": "comparison_models/patchtst/02_TEN_Tennessee/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/patchtst/02_TEN_Tennessee/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/patchtst/02_TEN_Tennessee/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/patchtst/02_TEN_Tennessee/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/patchtst/02_TEN_Tennessee/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/patchtst/02_TEN_Tennessee/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/patchtst/03_CENT_Central/model.pt",
+      "bytes": 1526161
+    },
+    {
+      "path": "comparison_models/patchtst/03_CENT_Central/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/patchtst/03_CENT_Central/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/patchtst/03_CENT_Central/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/patchtst/03_CENT_Central/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/patchtst/03_CENT_Central/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/patchtst/03_CENT_Central/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/patchtst/05_SE_Southeast/model.pt",
+      "bytes": 1526161
+    },
+    {
+      "path": "comparison_models/patchtst/05_SE_Southeast/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/patchtst/05_SE_Southeast/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/patchtst/05_SE_Southeast/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/patchtst/05_SE_Southeast/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/patchtst/05_SE_Southeast/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/patchtst/05_SE_Southeast/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/tcn/02_TEN_Tennessee/model.pt",
+      "bytes": 202440
+    },
+    {
+      "path": "comparison_models/tcn/02_TEN_Tennessee/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/tcn/02_TEN_Tennessee/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/tcn/02_TEN_Tennessee/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/tcn/02_TEN_Tennessee/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/tcn/02_TEN_Tennessee/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/tcn/02_TEN_Tennessee/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/tcn/03_CENT_Central/model.pt",
+      "bytes": 202440
+    },
+    {
+      "path": "comparison_models/tcn/03_CENT_Central/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/tcn/03_CENT_Central/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/tcn/03_CENT_Central/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/tcn/03_CENT_Central/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/tcn/03_CENT_Central/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/tcn/03_CENT_Central/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/tcn/05_SE_Southeast/model.pt",
+      "bytes": 202440
+    },
+    {
+      "path": "comparison_models/tcn/05_SE_Southeast/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/tcn/05_SE_Southeast/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/tcn/05_SE_Southeast/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "comparison_models/tcn/05_SE_Southeast/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/tcn/05_SE_Southeast/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "comparison_models/tcn/05_SE_Southeast/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/02_TEN_Tennessee/edrvfl_model.pkl",
+      "bytes": 23776076
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/02_TEN_Tennessee/feature_mean.npy",
+      "bytes": 4352
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/02_TEN_Tennessee/feature_std.npy",
+      "bytes": 4352
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/02_TEN_Tennessee/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/02_TEN_Tennessee/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/02_TEN_Tennessee/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/02_TEN_Tennessee/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/02_TEN_Tennessee/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/02_TEN_Tennessee/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/03_CENT_Central/edrvfl_model.pkl",
+      "bytes": 23776078
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/03_CENT_Central/feature_mean.npy",
+      "bytes": 4352
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/03_CENT_Central/feature_std.npy",
+      "bytes": 4352
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/03_CENT_Central/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/03_CENT_Central/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/03_CENT_Central/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/03_CENT_Central/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/03_CENT_Central/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/03_CENT_Central/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/05_SE_Southeast/edrvfl_model.pkl",
+      "bytes": 23776078
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/05_SE_Southeast/feature_mean.npy",
+      "bytes": 4352
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/05_SE_Southeast/feature_std.npy",
+      "bytes": 4352
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/05_SE_Southeast/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/05_SE_Southeast/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/05_SE_Southeast/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/05_SE_Southeast/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/05_SE_Southeast/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A1_edRVFL_backbone/05_SE_Southeast/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/02_TEN_Tennessee/edrvfl_model.pkl",
+      "bytes": 25617348
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/02_TEN_Tennessee/feature_mean.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/02_TEN_Tennessee/feature_std.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/02_TEN_Tennessee/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/02_TEN_Tennessee/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/02_TEN_Tennessee/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/02_TEN_Tennessee/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/02_TEN_Tennessee/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/02_TEN_Tennessee/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/03_CENT_Central/edrvfl_model.pkl",
+      "bytes": 25617350
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/03_CENT_Central/feature_mean.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/03_CENT_Central/feature_std.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/03_CENT_Central/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/03_CENT_Central/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/03_CENT_Central/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/03_CENT_Central/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/03_CENT_Central/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/03_CENT_Central/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/05_SE_Southeast/edrvfl_model.pkl",
+      "bytes": 25617350
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/05_SE_Southeast/feature_mean.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/05_SE_Southeast/feature_std.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/05_SE_Southeast/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/05_SE_Southeast/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/05_SE_Southeast/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/05_SE_Southeast/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/05_SE_Southeast/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A2_edRVFL_selected_features/05_SE_Southeast/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/02_TEN_Tennessee/edrvfl_model.pkl",
+      "bytes": 51238778
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/02_TEN_Tennessee/feature_mean.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/02_TEN_Tennessee/feature_std.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/02_TEN_Tennessee/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/02_TEN_Tennessee/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/02_TEN_Tennessee/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/02_TEN_Tennessee/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/02_TEN_Tennessee/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/02_TEN_Tennessee/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/03_CENT_Central/edrvfl_model.pkl",
+      "bytes": 51238771
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/03_CENT_Central/feature_mean.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/03_CENT_Central/feature_std.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/03_CENT_Central/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/03_CENT_Central/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/03_CENT_Central/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/03_CENT_Central/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/03_CENT_Central/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/03_CENT_Central/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/05_SE_Southeast/edrvfl_model.pkl",
+      "bytes": 51238744
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/05_SE_Southeast/feature_mean.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/05_SE_Southeast/feature_std.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/05_SE_Southeast/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/05_SE_Southeast/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/05_SE_Southeast/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/05_SE_Southeast/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/05_SE_Southeast/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A3_PRR_edRVFL/05_SE_Southeast/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/base_prr_edrvfl_model.pkl",
+      "bytes": 58427349
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/feature_mean.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/feature_std.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/lstm_residual_model.pt",
+      "bytes": 297912
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/test_base_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/test_lstm_direction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/test_lstm_magnitude_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/test_lstm_residual_hat_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/test_lstm_residual_hat_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/val_base_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/val_lstm_direction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/val_lstm_magnitude_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/val_lstm_residual_hat_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/val_lstm_residual_hat_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/base_prr_edrvfl_model.pkl",
+      "bytes": 57828432
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/feature_mean.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/feature_std.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/lstm_residual_model.pt",
+      "bytes": 297912
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/test_base_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/test_lstm_direction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/test_lstm_magnitude_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/test_lstm_residual_hat_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/test_lstm_residual_hat_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/val_base_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/val_lstm_direction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/val_lstm_magnitude_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/val_lstm_residual_hat_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/val_lstm_residual_hat_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/base_prr_edrvfl_model.pkl",
+      "bytes": 56031179
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/feature_mean.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/feature_std.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/lstm_residual_model.pt",
+      "bytes": 297912
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/test_base_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/test_lstm_direction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/test_lstm_magnitude_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/test_lstm_residual_hat_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/test_lstm_residual_hat_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/val_base_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/val_lstm_direction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/val_lstm_magnitude_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/val_lstm_residual_hat_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/val_lstm_residual_hat_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/test_base_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/test_gamma_exp_gate.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/test_lstm_residual_hat_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/val_base_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/val_gamma_exp_gate.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/val_lstm_residual_hat_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/test_base_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/test_gamma_exp_gate.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/test_lstm_residual_hat_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/val_base_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/val_gamma_exp_gate.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/val_lstm_residual_hat_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/test_base_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/test_gamma_exp_gate.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/test_lstm_residual_hat_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/val_base_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/val_gamma_exp_gate.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/val_lstm_residual_hat_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/test_base_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/test_gamma_exp_gate.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/test_lstm_residual_hat_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/val_base_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/val_gamma_exp_gate.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/val_lstm_residual_hat_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/test_base_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/test_gamma_exp_gate.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/test_lstm_residual_hat_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/val_base_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/val_gamma_exp_gate.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/val_lstm_residual_hat_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/test_base_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/test_gamma_exp_gate.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/test_lstm_residual_hat_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/test_prediction_norm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/test_true_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/val_base_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/val_gamma_exp_gate.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/val_lstm_residual_hat_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/val_prediction_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/val_prediction_norm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/val_true_denorm.npy",
+      "bytes": 17264
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.1/02_TEN_Tennessee/feature_mean.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.1/02_TEN_Tennessee/feature_std.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.1/02_TEN_Tennessee/model.pkl",
+      "bytes": 58427350
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.1/02_TEN_Tennessee/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.1/02_TEN_Tennessee/test_true_denorm.npy",
+      "bytes": 34448
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.1/03_CENT_Central/feature_mean.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.1/03_CENT_Central/feature_std.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.1/03_CENT_Central/model.pkl",
+      "bytes": 57828433
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.1/03_CENT_Central/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.1/03_CENT_Central/test_true_denorm.npy",
+      "bytes": 34448
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.1/05_SE_Southeast/feature_mean.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.1/05_SE_Southeast/feature_std.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.1/05_SE_Southeast/model.pkl",
+      "bytes": 56031180
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.1/05_SE_Southeast/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.1/05_SE_Southeast/test_true_denorm.npy",
+      "bytes": 34448
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.2/02_TEN_Tennessee/feature_mean.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.2/02_TEN_Tennessee/feature_std.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.2/02_TEN_Tennessee/model.pkl",
+      "bytes": 51238817
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.2/02_TEN_Tennessee/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.2/02_TEN_Tennessee/test_true_denorm.npy",
+      "bytes": 34448
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.2/03_CENT_Central/feature_mean.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.2/03_CENT_Central/feature_std.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.2/03_CENT_Central/model.pkl",
+      "bytes": 51238943
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.2/03_CENT_Central/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.2/03_CENT_Central/test_true_denorm.npy",
+      "bytes": 34448
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.2/05_SE_Southeast/feature_mean.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.2/05_SE_Southeast/feature_std.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.2/05_SE_Southeast/model.pkl",
+      "bytes": 51238835
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.2/05_SE_Southeast/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.2/05_SE_Southeast/test_true_denorm.npy",
+      "bytes": 34448
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.3/02_TEN_Tennessee/feature_mean.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.3/02_TEN_Tennessee/feature_std.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.3/02_TEN_Tennessee/model.pkl",
+      "bytes": 58427350
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.3/02_TEN_Tennessee/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.3/02_TEN_Tennessee/test_true_denorm.npy",
+      "bytes": 34448
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.3/03_CENT_Central/feature_mean.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.3/03_CENT_Central/feature_std.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.3/03_CENT_Central/model.pkl",
+      "bytes": 57828433
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.3/03_CENT_Central/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.3/03_CENT_Central/test_true_denorm.npy",
+      "bytes": 34448
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.3/05_SE_Southeast/feature_mean.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.3/05_SE_Southeast/feature_std.npy",
+      "bytes": 4824
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.3/05_SE_Southeast/model.pkl",
+      "bytes": 56031180
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.3/05_SE_Southeast/test_prediction_denorm.npy",
+      "bytes": 17288
+    },
+    {
+      "path": "A4_replication/checkpoints/A4.3/05_SE_Southeast/test_true_denorm.npy",
+      "bytes": 34448
+    }
+  ]
+}

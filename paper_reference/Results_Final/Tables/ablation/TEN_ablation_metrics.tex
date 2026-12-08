@@ -1,0 +1,27 @@
+\begin{table}[h!]
+\centering
+\begingroup
+\color{revisionblue}
+\caption{Ablation performance on the Tennessee dataset.}
+\label{tab_ten_ablation_metrics}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & RMSE \hlg{$\downarrow$} & MAE \hlg{$\downarrow$} & MAPE (\%) \hlg{$\downarrow$} & $R^2$ \hlg{$\uparrow$} & NRMSE (\%) \hlg{$\downarrow$} & NMAE (\%) \hlg{$\downarrow$} \\
+\midrule
+A6 & \textbf{517.21} & \textbf{384.57} & \textbf{2.07} & \textbf{0.9832} & \textbf{2.85} & \textbf{2.12} \\
+A5 & 527.41 & 390.67 & 2.11 & 0.9825 & 2.90 & 2.15 \\
+A4.3 & 588.66 & 435.04 & 2.32 & 0.9783 & 3.24 & 2.40 \\
+A4.1 & 589.66 & 435.17 & 2.33 & 0.9782 & 3.25 & 2.40 \\
+A4.2 & 591.15 & 435.74 & 2.33 & 0.9781 & 3.26 & 2.40 \\
+A3 & 588.66 & 433.47 & 2.32 & 0.9783 & 3.24 & 2.39 \\
+A2 & 653.32 & 474.15 & 2.51 & 0.9732 & 3.60 & 2.61 \\
+A1 & 654.39 & 475.14 & 2.52 & 0.9731 & 3.60 & 2.62 \\
+\bottomrule
+\end{tabular}%
+}
+\endgroup
+\end{table}

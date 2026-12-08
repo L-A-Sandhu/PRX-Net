@@ -1,0 +1,15 @@
+{
+    "Variant": "A6",
+    "Model variant": "PRR-edRVFL-RSC-BF-LSTM-ExpGate",
+    "dataset": "03_CENT_Central",
+    "best_params": {
+        "beta": 12.0,
+        "decay": 0.8,
+        "error_power": 1.0,
+        "candidate_scale": 1.25,
+        "prior_mix": 0.0
+    },
+    "selection": "validation NRMSE_percent",
+    "source_residual": "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central",
+    "policy": "LSTM residual candidate with causal recoverable exponential previous-error confidence gate."
+}

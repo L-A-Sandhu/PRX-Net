@@ -1,0 +1,165 @@
+{
+  "chapter": 4,
+  "checks": [
+    {
+      "check": "generated/comparison_verification.json",
+      "passed": true,
+      "details": {
+        "runs": 15
+      }
+    },
+    {
+      "check": "generated/ablation_verification.json",
+      "passed": true,
+      "details": {
+        "runs": 9
+      }
+    },
+    {
+      "check": "PRX-Net full checkpoints",
+      "passed": true,
+      "details": {
+        "regions": 3
+      }
+    },
+    {
+      "check": "sota six-metric paper comparison",
+      "passed": true,
+      "details": {
+        "compared_rows": 18,
+        "differences": []
+      }
+    },
+    {
+      "check": "ablation six-metric paper comparison",
+      "passed": true,
+      "details": {
+        "compared_rows": 24,
+        "differences": []
+      }
+    },
+    {
+      "check": "A5 checkpoint 02_TEN_Tennessee",
+      "passed": true,
+      "details": {
+        "max_abs_MW": 0.001953125
+      }
+    },
+    {
+      "check": "A5 checkpoint 03_CENT_Central",
+      "passed": true,
+      "details": {
+        "max_abs_MW": 0.00390625
+      }
+    },
+    {
+      "check": "A5 checkpoint 05_SE_Southeast",
+      "passed": true,
+      "details": {
+        "max_abs_MW": 0.00390625
+      }
+    },
+    {
+      "check": "figure TEN_sota_top3_horizon_plot",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "figure CENT_sota_top3_horizon_plot",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "figure SE_sota_top3_horizon_plot",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "figure sota_cross_dataset_top3_horizon_plot",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "statistical figure sota",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "table sota TEN",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "table sota CENT",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "table sota SE",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "proposed model last in sota table",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "figure TEN_ablation_top3_horizon_plot",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "figure CENT_ablation_top3_horizon_plot",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "figure SE_ablation_top3_horizon_plot",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "figure ablation_cross_dataset_top3_horizon_plot",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "statistical figure ablation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "table ablation TEN",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "table ablation CENT",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "table ablation SE",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "proposed model last in ablation table",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "A4 controlled replicas within declared paper tolerance",
+      "passed": true,
+      "details": {
+        "regional_results": 9
+      }
+    }
+  ],
+  "exceptions": [],
+  "notes": [
+    "A4.1 and A4.2 use fixed-configuration training checkpoints; A4.3 uses the fitted full-model backbone."
+  ],
+  "verified_scope_passed": true
+}

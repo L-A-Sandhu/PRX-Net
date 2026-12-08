@@ -1,0 +1,25 @@
+\begin{table}[h!]
+\centering
+\caption{\hl{Cross-dataset average accuracy, trainable-parameter count, and latency. Latency is measured per forecast window.}}
+\label{tab_sota_runtime_trainable}
+\begingroup
+\color{revisionblue}
+\scriptsize
+\setlength{\tabcolsep}{5.0pt}
+\renewcommand{\arraystretch}{1.08}
+\resizebox{0.86\textwidth}{!}{%
+\begin{tabular}{lrrr}
+\toprule
+Model & NMAE (\%) \hlg{$\downarrow$} & Trainable parameters \hlg{$\downarrow$} & Latency (ms) \hlg{$\downarrow$} \\
+\midrule
+PRX-Net & \textbf{2.09} & 73.74K & 0.448 \\
+iTransformer \hlg{\cite{liu2024itransformer}} & 2.20 & 211.72K & \textbf{0.044} \\
+PatchTST \hlg{\cite{nie2023patchtst}} & 2.31 & 59.33K & 0.589 \\
+edRVFL \hlg{\cite{shi2021edrvfl}} & 2.40 & 0 & 0.261 \\
+LSTM \hlg{\cite{hochreiter1997lstm}} & 3.46 & 469.00K & 0.538 \\
+TCN \hlg{\cite{bai2018tcn}} & 3.94 & 49.41K & 0.084 \\
+\bottomrule
+\end{tabular}%
+}
+\endgroup
+\end{table}

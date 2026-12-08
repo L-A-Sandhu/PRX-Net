@@ -1,0 +1,9 @@
+model_key,Parameters,Trainable,MFLOPs
+crossformer,,719088.0,36.491695
+edrvfl,3102912.0,0.0,6.205854
+itransformer,,211718.0,1.794177
+lstm,,468998.0,0.003072
+patchtst,,59334.0,9.257743
+prx-net,4147942.0,19846.0,11.996007
+tcn,,49414.0,0.016896
+timexer,,161222.0,7.135710999999999

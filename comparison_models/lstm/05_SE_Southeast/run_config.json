@@ -1,0 +1,36 @@
+{
+    "model": "lstm",
+    "dataset": "05_SE_Southeast",
+    "best_global_params": {
+        "lstm_layers": 2,
+        "dropout": 0.0,
+        "lstm_units_l1": 128,
+        "lstm_activation_l1": "relu",
+        "lstm_units_l2": 256,
+        "lstm_activation_l2": "gelu",
+        "lr": 0.0013524612562098156,
+        "weight_decay": 2.2776510574279767e-07,
+        "batch_size": 256
+    },
+    "input_shape_train": [
+        5830,
+        96,
+        11
+    ],
+    "output_shape_train": [
+        5830,
+        6
+    ],
+    "fixed_optimizer": {
+        "lr": 0.0013524612562098156,
+        "weight_decay": 2.2776510574279767e-07,
+        "batch_size": 256,
+        "source": "proposed LSTM residual learner"
+    },
+    "normalization": {
+        "inputs_are_normalized": true,
+        "targets_are_normalized": true,
+        "metrics_are_denormalized": true,
+        "predictions_saved_as_normalized_and_denormalized_numpy": true
+    }
+}

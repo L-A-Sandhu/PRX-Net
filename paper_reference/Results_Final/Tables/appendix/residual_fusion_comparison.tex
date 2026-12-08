@@ -1,0 +1,23 @@
+\begin{table}[h!]
+\centering
+\begingroup
+\color{revisionblue}
+\caption{Additional baseline, residual-correction, and fusion comparison on the cross-dataset average.}
+\label{tab_appendix_residual_fusion}
+\small
+\begin{tabular}{lrrrr}
+\hline
+Model & RMSE \hlg{$\downarrow$} & MAE \hlg{$\downarrow$} & MAPE (\%) \hlg{$\downarrow$} & \(R^2\) \hlg{$\uparrow$} \\
+\hline
+Naive & 3458.44 & 2657.86 & 9.79 & 0.5736 \\
+ARIMA \hlg{[13]} & 1490.59 & 978.01 & 3.77 & 0.9211 \\
+SARIMA \hlg{[12]} & 1230.76 & 871.38 & 3.39 & 0.9456 \\
+SVR & 1295.38 & 960.03 & 3.62 & 0.9386 \\
+Standalone LSTM \hlg{[35]} & 1115.81 & 864.97 & 3.27 & 0.9555 \\
+Fixed PRRBM-LSTM fusion & 802.97 & 589.91 & 2.24 & 0.9773 \\
+A5 PRRBM-RRCM & 750.30 & 535.22 & 2.04 & 0.9803 \\
+A6 PRX-Net & \textbf{740.82} & \textbf{528.89} & \textbf{2.02} & \textbf{0.9808} \\
+\hline
+\end{tabular}
+\endgroup
+\end{table}

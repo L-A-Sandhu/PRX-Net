@@ -1,0 +1,20 @@
+{
+    "model": "patchtst",
+    "dataset": "03_CENT_Central",
+    "checkpoint": "Results/SOTA_SeqModels/patchtst/03_CENT_Central/model.pt",
+    "input_shape": [
+        1,
+        96,
+        11
+    ],
+    "output_horizon": 6,
+    "total_parameters": 59334,
+    "trainable_parameters": 59334,
+    "nontrainable_parameters": 0,
+    "hook_estimated_flops_per_forward": 22471680,
+    "profiler_flops_per_forward": 9257743,
+    "reported_flops_per_forward": 9257743,
+    "reported_mflops_per_forward": 9.257743,
+    "reported_gflops_per_forward": 0.009257743,
+    "note": "FLOPs are for one forward pass with batch_size argument. Hook estimate covers Linear, Conv1d, and LSTM; profiler captures supported Torch ops when available."
+}

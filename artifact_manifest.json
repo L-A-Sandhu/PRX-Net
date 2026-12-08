@@ -1,0 +1,2242 @@
+{
+  "Process_data/02_TEN_Tennessee/X_test.npy": {
+    "bytes": 3020288,
+    "sha256": "e38783cd40265850cfba8c001a83332e2fa664dae6a38643b1a03c93acceb7fe",
+    "data": true
+  },
+  "Process_data/02_TEN_Tennessee/X_train.npy": {
+    "bytes": 24626048,
+    "sha256": "e1d7e2a9cb40d9fcaea946b498c4b279f6c230f9c89e886f0efbfb50a1a3a188",
+    "data": true
+  },
+  "Process_data/02_TEN_Tennessee/X_val.npy": {
+    "bytes": 3016064,
+    "sha256": "bb4bdc4b29e0c0e1855db7ecdc300f7efa452f212c92937a760a6a9dfb8e857b",
+    "data": true
+  },
+  "Process_data/02_TEN_Tennessee/Y_test.npy": {
+    "bytes": 17288,
+    "sha256": "2719cf70e2d717222a208e5da985e90af8fa1020082098af18fd23ae6df72ea9",
+    "data": true
+  },
+  "Process_data/02_TEN_Tennessee/Y_train.npy": {
+    "bytes": 140048,
+    "sha256": "2037190a7cc900e9352834ee0d113c591303c2a3ce22a8ecc61e67f38fd4985e",
+    "data": true
+  },
+  "Process_data/02_TEN_Tennessee/Y_val.npy": {
+    "bytes": 17264,
+    "sha256": "578b2968bc8e72e82f9ba8bc8a03e7e5b431729c3add17a91773959572b25930",
+    "data": true
+  },
+  "Process_data/02_TEN_Tennessee/metadata.json": {
+    "bytes": 3576,
+    "sha256": "98f8c08985e949b2d636e24a22944edff50f36d1a99022c2df25f03b5a8b7acf",
+    "data": true
+  },
+  "Process_data/03_CENT_Central/X_test.npy": {
+    "bytes": 3020288,
+    "sha256": "83c7176501460ed67ee88faf55b3ac22196ef9e00ee5ba56fb5de2d123f63b23",
+    "data": true
+  },
+  "Process_data/03_CENT_Central/X_train.npy": {
+    "bytes": 24626048,
+    "sha256": "7cdb6cdedb525fcf5c7af57d775dc4dc4654e271a28f806bd123b47cd0327b65",
+    "data": true
+  },
+  "Process_data/03_CENT_Central/X_val.npy": {
+    "bytes": 3016064,
+    "sha256": "1813306aef2f9c667afd9cc183a79379e1fde7a93b8a4810cc04b1b6ed807452",
+    "data": true
+  },
+  "Process_data/03_CENT_Central/Y_test.npy": {
+    "bytes": 17288,
+    "sha256": "c10cdaed2f6821b68379e99609346bc2dd343c37f6a8b97c08d5a3fff711ca37",
+    "data": true
+  },
+  "Process_data/03_CENT_Central/Y_train.npy": {
+    "bytes": 140048,
+    "sha256": "3d751210c0173135d801810af90d39ca35a021b739149a44025f41fec88f7686",
+    "data": true
+  },
+  "Process_data/03_CENT_Central/Y_val.npy": {
+    "bytes": 17264,
+    "sha256": "18b748733c856a7128d44f31a09245db223fd144dbee595358f98e9f1a0ea318",
+    "data": true
+  },
+  "Process_data/03_CENT_Central/metadata.json": {
+    "bytes": 3581,
+    "sha256": "2d13b1f86226182efd73047f2d51019dcdb2c1cbe89855aae68c9be3ff34617e",
+    "data": true
+  },
+  "Process_data/05_SE_Southeast/X_test.npy": {
+    "bytes": 3020288,
+    "sha256": "e0c7104285484f4821b8c5d2b5808a2b84e0e9abb057d073e65b59016ba9df2e",
+    "data": true
+  },
+  "Process_data/05_SE_Southeast/X_train.npy": {
+    "bytes": 24626048,
+    "sha256": "5d6288ec92e91229c4615458cd40bf764150ddcb69799328fd92815f917461e0",
+    "data": true
+  },
+  "Process_data/05_SE_Southeast/X_val.npy": {
+    "bytes": 3016064,
+    "sha256": "308722f0c25f241a0c92821db909236ae059d118a4385f8110c31990c812d38a",
+    "data": true
+  },
+  "Process_data/05_SE_Southeast/Y_test.npy": {
+    "bytes": 17288,
+    "sha256": "5c5f17b78d44ef6635ab264f70aac5154ffc956d6a18c6ad63b53b4f03ee7fba",
+    "data": true
+  },
+  "Process_data/05_SE_Southeast/Y_train.npy": {
+    "bytes": 140048,
+    "sha256": "33330f5f90d2c0cb413f4dca6f7942f1a528b5b6c4f7c6671ebe61a3cbacdf58",
+    "data": true
+  },
+  "Process_data/05_SE_Southeast/Y_val.npy": {
+    "bytes": 17264,
+    "sha256": "1504799ba30f36afb5259783083a05796a38aa281a3ecebb62c1b9d5c2abb2fb",
+    "data": true
+  },
+  "Process_data/05_SE_Southeast/metadata.json": {
+    "bytes": 3577,
+    "sha256": "f78f4f3508c2b2ba8bc6f8be6d9417655c9eae15c4e340b0b63534ae0d697c4e",
+    "data": true
+  },
+  "comparison_models/edRVFL/02_TEN_Tennessee/edrvfl_model.pkl": {
+    "bytes": 23776076,
+    "sha256": "796ccd6424f2b253fe7d7468473e9991f0c30354d2cf7d7b6fa138c51d8284c2",
+    "data": false
+  },
+  "comparison_models/edRVFL/02_TEN_Tennessee/feature_mean.npy": {
+    "bytes": 4352,
+    "sha256": "d27fb89a7dca74c5399236248d48b3a492ff3ac37de118d0e85da2a87f60cb2a",
+    "data": false
+  },
+  "comparison_models/edRVFL/02_TEN_Tennessee/feature_std.npy": {
+    "bytes": 4352,
+    "sha256": "c3121796ec1556c952201d075d6e7857b3114c4304d4bf975180f00606cc16bf",
+    "data": false
+  },
+  "comparison_models/edRVFL/02_TEN_Tennessee/run_config.json": {
+    "bytes": 880,
+    "sha256": "49382bfc7c6360b7218a0a384b833a9aecb5e14cd036d51c793247ff185309e3",
+    "data": false
+  },
+  "comparison_models/edRVFL/02_TEN_Tennessee/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "9f3d2dfc9a9f069f4af73099ce75a33ab1679f712df6c99fe65f81369b754316",
+    "data": false
+  },
+  "comparison_models/edRVFL/02_TEN_Tennessee/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "376dfd23e74bd96666db388aeb2eca9c0f0dc85f52242fc76124a8f92bfd1da9",
+    "data": false
+  },
+  "comparison_models/edRVFL/02_TEN_Tennessee/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "ed8d5e622fd36ca75af6c0cb04f75cccb45de402fb0b86e4078b2bcd3ace3115",
+    "data": false
+  },
+  "comparison_models/edRVFL/02_TEN_Tennessee/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e6a0dcf1764dc09bdd22e99882e769a3f1c69bb00b48723438658a5df327b44e",
+    "data": false
+  },
+  "comparison_models/edRVFL/02_TEN_Tennessee/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "519e8f1e797411b3ecb6c5dc51b4903b1c6a4ada618ccc1921b7f9210873a187",
+    "data": false
+  },
+  "comparison_models/edRVFL/02_TEN_Tennessee/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e304d0e66e4e0790883ec02526148b18785cf9dba22fc948f0bf4cfa97f80e5d",
+    "data": false
+  },
+  "comparison_models/edRVFL/03_CENT_Central/edrvfl_model.pkl": {
+    "bytes": 23776078,
+    "sha256": "b3feb8d88480cbed24a9fc801040b41612963ad2530a42b1524a7e5fc77abd1f",
+    "data": false
+  },
+  "comparison_models/edRVFL/03_CENT_Central/feature_mean.npy": {
+    "bytes": 4352,
+    "sha256": "b93c681e294b490f2f86dab5a8aa5923acbb72f6577ce1df7720227e855de001",
+    "data": false
+  },
+  "comparison_models/edRVFL/03_CENT_Central/feature_std.npy": {
+    "bytes": 4352,
+    "sha256": "a27f70e04b2f6d11841a40adeb2d23d53a93cedb6987e611a8a24187882f031d",
+    "data": false
+  },
+  "comparison_models/edRVFL/03_CENT_Central/run_config.json": {
+    "bytes": 880,
+    "sha256": "49382bfc7c6360b7218a0a384b833a9aecb5e14cd036d51c793247ff185309e3",
+    "data": false
+  },
+  "comparison_models/edRVFL/03_CENT_Central/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "ff2b584af8e8d85d3a18b9ef0c8a31d373e3fc098fc08a3c563318d05c5feaf6",
+    "data": false
+  },
+  "comparison_models/edRVFL/03_CENT_Central/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "56f68b982d81f86cbbf0f56c9f1a962f19a1f223c5fe5d07ac5ce1d91e884afd",
+    "data": false
+  },
+  "comparison_models/edRVFL/03_CENT_Central/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "60a8f851fb4f04a55b020136a261d9315de2d5d1cc8ce78d0f374d6b1988cfc7",
+    "data": false
+  },
+  "comparison_models/edRVFL/03_CENT_Central/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "84de798a9eab1bade219b4ecbbe83e7f0458d3892cde3ef45ced86cb17b0b53b",
+    "data": false
+  },
+  "comparison_models/edRVFL/03_CENT_Central/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "da3a665515e436d8b3f015fd73cddb35a402697231aad6b8a7b425c949c69e35",
+    "data": false
+  },
+  "comparison_models/edRVFL/03_CENT_Central/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e8a846838b5b0534a2d2b17ecc3e448fe1fa16a94fa47f0e1bd603be7b44589f",
+    "data": false
+  },
+  "comparison_models/edRVFL/05_SE_Southeast/edrvfl_model.pkl": {
+    "bytes": 23776078,
+    "sha256": "917eee6a584f1f534860ca1df57308aba41fc68ea482cf624030b7ec6c3b9364",
+    "data": false
+  },
+  "comparison_models/edRVFL/05_SE_Southeast/feature_mean.npy": {
+    "bytes": 4352,
+    "sha256": "b6f54d5da6dac71c0b4f9ee1c1e3694826add4f8e30f63598c26cababfe00c3d",
+    "data": false
+  },
+  "comparison_models/edRVFL/05_SE_Southeast/feature_std.npy": {
+    "bytes": 4352,
+    "sha256": "aeb1f81751592501d507981b04be1602e228b9fff8092207a129e56d5d14bd1a",
+    "data": false
+  },
+  "comparison_models/edRVFL/05_SE_Southeast/run_config.json": {
+    "bytes": 880,
+    "sha256": "49382bfc7c6360b7218a0a384b833a9aecb5e14cd036d51c793247ff185309e3",
+    "data": false
+  },
+  "comparison_models/edRVFL/05_SE_Southeast/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "e00e904347fe8f518f018d32540c2f5555c1a7e0ee61a98ed002043f62afed21",
+    "data": false
+  },
+  "comparison_models/edRVFL/05_SE_Southeast/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "9ffc1e962d86a54dd595ed7a1e93ed8531427603b59096f063add7b7c2a014e3",
+    "data": false
+  },
+  "comparison_models/edRVFL/05_SE_Southeast/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "4148e32a3875b7fdf9c296301dd6d5f62adf1e0ede801598415a90fbc6f8629d",
+    "data": false
+  },
+  "comparison_models/edRVFL/05_SE_Southeast/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "ec1e985ba3a45c77753b80c74333fbf7ae0a7a8bb5de5108695fef443f63dfc1",
+    "data": false
+  },
+  "comparison_models/edRVFL/05_SE_Southeast/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "c75ff4537d353a54dbdf647b35d3eb9fe2c29cf2bb2b6cfd095e817131b21ae4",
+    "data": false
+  },
+  "comparison_models/edRVFL/05_SE_Southeast/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "23d34b030a4b1bc6b86b5edc7fa376bf71c89226097cd9c4f0266f17eb4d9b1e",
+    "data": false
+  },
+  "comparison_models/itransformer/02_TEN_Tennessee/complexity.json": {
+    "bytes": 739,
+    "sha256": "564c587e38ec1aaf8787ced523915699490fca72db6fb8140e3e142905a389a6",
+    "data": false
+  },
+  "comparison_models/itransformer/02_TEN_Tennessee/model.pt": {
+    "bytes": 854048,
+    "sha256": "061548be5db1fc39c69c5692c01004dd7998997544f593ebfab66a50bb563498",
+    "data": false
+  },
+  "comparison_models/itransformer/02_TEN_Tennessee/run_config.json": {
+    "bytes": 1003,
+    "sha256": "46ea840b8aaf3da68c8410bb155475ceb053128a04ffd67c1795034c26056f89",
+    "data": false
+  },
+  "comparison_models/itransformer/02_TEN_Tennessee/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "c1a8d87b54879a68ed69f28063624b7ab7208f931b3194d637c1524dcf929cab",
+    "data": false
+  },
+  "comparison_models/itransformer/02_TEN_Tennessee/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "50d6efa24738bcc36d0a4c372292ebcb449cd2c4c8e821d9aa7c46934b98d7f4",
+    "data": false
+  },
+  "comparison_models/itransformer/02_TEN_Tennessee/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "ed8d5e622fd36ca75af6c0cb04f75cccb45de402fb0b86e4078b2bcd3ace3115",
+    "data": false
+  },
+  "comparison_models/itransformer/02_TEN_Tennessee/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "34658b66e9d9f547f7c444772bc11a39ed245fe9fec78c3f89e2a203a5cdcfde",
+    "data": false
+  },
+  "comparison_models/itransformer/02_TEN_Tennessee/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "44e9409dee9b8335acfc8321bb80701524b6f329f74789823049dccd387a2566",
+    "data": false
+  },
+  "comparison_models/itransformer/02_TEN_Tennessee/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e304d0e66e4e0790883ec02526148b18785cf9dba22fc948f0bf4cfa97f80e5d",
+    "data": false
+  },
+  "comparison_models/itransformer/03_CENT_Central/complexity.json": {
+    "bytes": 737,
+    "sha256": "9ac7f312156882a8392ecb60205df17dbf4dc899e701c3ac4b1d476cac59368d",
+    "data": false
+  },
+  "comparison_models/itransformer/03_CENT_Central/model.pt": {
+    "bytes": 854048,
+    "sha256": "63289ba2a7e56b6c822f4ad8fc5252825b79ddfcec858c8169bc5e1191ca0aac",
+    "data": false
+  },
+  "comparison_models/itransformer/03_CENT_Central/run_config.json": {
+    "bytes": 1002,
+    "sha256": "518ed679a4e98df03c069224ad406ae5378327fa76ad28b0a54c6c40c41f5ee3",
+    "data": false
+  },
+  "comparison_models/itransformer/03_CENT_Central/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "1e07cbc31cf6d7612853267724687e8a49cd94159a0800a1812e2e38dee747aa",
+    "data": false
+  },
+  "comparison_models/itransformer/03_CENT_Central/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "ae7838f3be980ae71447588ca7f8d3dec467682eb6ef126688f58dbfee037205",
+    "data": false
+  },
+  "comparison_models/itransformer/03_CENT_Central/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "60a8f851fb4f04a55b020136a261d9315de2d5d1cc8ce78d0f374d6b1988cfc7",
+    "data": false
+  },
+  "comparison_models/itransformer/03_CENT_Central/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "ce7f6742a8c6ebe023c8f52aeb6d257f8517f4e5d4fd0ed33af3998c6b2f32b2",
+    "data": false
+  },
+  "comparison_models/itransformer/03_CENT_Central/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "2c32922ae6a731ede5d2ce58b469a4a1bd99827863f16273c98fe2cda876a4ee",
+    "data": false
+  },
+  "comparison_models/itransformer/03_CENT_Central/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e8a846838b5b0534a2d2b17ecc3e448fe1fa16a94fa47f0e1bd603be7b44589f",
+    "data": false
+  },
+  "comparison_models/itransformer/05_SE_Southeast/complexity.json": {
+    "bytes": 737,
+    "sha256": "7d0a60a3d805a9738214aa4f371c0e3ea36febeb3a8069f51d155a1411c33a3b",
+    "data": false
+  },
+  "comparison_models/itransformer/05_SE_Southeast/model.pt": {
+    "bytes": 854048,
+    "sha256": "acf40c20493de831ab959455745c60dde63fcf1a6ffb4ebd1d8456c8723e7136",
+    "data": false
+  },
+  "comparison_models/itransformer/05_SE_Southeast/run_config.json": {
+    "bytes": 1002,
+    "sha256": "7eee7159b5f99358d3daaa4fd3299b22ab24fd18efc3fac4ff35067a09c932f5",
+    "data": false
+  },
+  "comparison_models/itransformer/05_SE_Southeast/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "8c5d9f92354f0507a26dfdddd0c59e4575dbf7d7a8c06b69e8c17e35193741ed",
+    "data": false
+  },
+  "comparison_models/itransformer/05_SE_Southeast/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "cd74311470fc20c0b1b15505825606db8e06a8bd2ded721966c7a8c0700611f9",
+    "data": false
+  },
+  "comparison_models/itransformer/05_SE_Southeast/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "4148e32a3875b7fdf9c296301dd6d5f62adf1e0ede801598415a90fbc6f8629d",
+    "data": false
+  },
+  "comparison_models/itransformer/05_SE_Southeast/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "cdad093ae6c9da1045c61ef9140f22399cfc82604a12903f614948f099672908",
+    "data": false
+  },
+  "comparison_models/itransformer/05_SE_Southeast/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "9aa10feb42abefa72b8e5321323e4e3184b654639e2ecec2d7bd0d2d94e44304",
+    "data": false
+  },
+  "comparison_models/itransformer/05_SE_Southeast/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "23d34b030a4b1bc6b86b5edc7fa376bf71c89226097cd9c4f0266f17eb4d9b1e",
+    "data": false
+  },
+  "comparison_models/lstm/02_TEN_Tennessee/complexity.json": {
+    "bytes": 716,
+    "sha256": "1807f0f9b062ec96dbecba9d57ab4512d5dcccda5a0a1b7ae82e53d169af6be3",
+    "data": false
+  },
+  "comparison_models/lstm/02_TEN_Tennessee/model.pt": {
+    "bytes": 1878720,
+    "sha256": "294b2f070f9d6e46f1eac6ff19ea0278cf243975cf7d05b28a9e0a1b83a58cba",
+    "data": false
+  },
+  "comparison_models/lstm/02_TEN_Tennessee/run_config.json": {
+    "bytes": 937,
+    "sha256": "88337519022dcde92946776bcb9daba81b6fef5d540158fe34ee87206bde61fe",
+    "data": false
+  },
+  "comparison_models/lstm/02_TEN_Tennessee/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "64f33417fd0a3e15fc449f50e9f38701faf6764a3caecdf3f18a98157b85d600",
+    "data": false
+  },
+  "comparison_models/lstm/02_TEN_Tennessee/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "9d3561597ac241cb0a1d1abad79c0b633762a07c651aa6b0e7a003e74f0005d2",
+    "data": false
+  },
+  "comparison_models/lstm/02_TEN_Tennessee/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "ed8d5e622fd36ca75af6c0cb04f75cccb45de402fb0b86e4078b2bcd3ace3115",
+    "data": false
+  },
+  "comparison_models/lstm/02_TEN_Tennessee/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "14df1f8b4631eaf0128240b9c679bd5923a20e010be1fdcc6dfda9f8b2d58c7d",
+    "data": false
+  },
+  "comparison_models/lstm/02_TEN_Tennessee/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "fd94202ab731185069cf46005bb6430b40b6336ba43332c8fa172f8c07a05930",
+    "data": false
+  },
+  "comparison_models/lstm/02_TEN_Tennessee/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e304d0e66e4e0790883ec02526148b18785cf9dba22fc948f0bf4cfa97f80e5d",
+    "data": false
+  },
+  "comparison_models/lstm/03_CENT_Central/complexity.json": {
+    "bytes": 714,
+    "sha256": "03b8f6bc053021a63d14284148c17d8207ea9d43c7d26ef240716574adbd3ed3",
+    "data": false
+  },
+  "comparison_models/lstm/03_CENT_Central/model.pt": {
+    "bytes": 1878720,
+    "sha256": "f82d56f097999595dcffe52ef3910c7f5d16d1f0187becf006dc33e2b97ed92e",
+    "data": false
+  },
+  "comparison_models/lstm/03_CENT_Central/run_config.json": {
+    "bytes": 936,
+    "sha256": "785b84f4a72f241b2fd0db28e74c1891c17b0c63e9e445d5a0f99433626939db",
+    "data": false
+  },
+  "comparison_models/lstm/03_CENT_Central/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "7394f27ebd1ba2622ffe941a10a82a4fffa2c3b93950bfae80b204f7228d1c9e",
+    "data": false
+  },
+  "comparison_models/lstm/03_CENT_Central/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "d6c2d0de7008cd12c37f5b78d090ac504d06790a3bea42c72e2c76673e9cbebd",
+    "data": false
+  },
+  "comparison_models/lstm/03_CENT_Central/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "60a8f851fb4f04a55b020136a261d9315de2d5d1cc8ce78d0f374d6b1988cfc7",
+    "data": false
+  },
+  "comparison_models/lstm/03_CENT_Central/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "6769d3a8f2fc4c45d38d7b465f80c27215d1a7c29336fad40408e36f2e2f54be",
+    "data": false
+  },
+  "comparison_models/lstm/03_CENT_Central/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "2d073bee4888738f0a29f3e17d46396d32d27a6eb19779430ca500a020d5387a",
+    "data": false
+  },
+  "comparison_models/lstm/03_CENT_Central/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e8a846838b5b0534a2d2b17ecc3e448fe1fa16a94fa47f0e1bd603be7b44589f",
+    "data": false
+  },
+  "comparison_models/lstm/05_SE_Southeast/complexity.json": {
+    "bytes": 714,
+    "sha256": "0d7e32c62555884cc902db151569df3f8505353ea9819cac2b016113c12f581f",
+    "data": false
+  },
+  "comparison_models/lstm/05_SE_Southeast/model.pt": {
+    "bytes": 1878720,
+    "sha256": "e2f1b3e2467d12ed92cc11ff1fa3e110304496746712c67c799e984595284549",
+    "data": false
+  },
+  "comparison_models/lstm/05_SE_Southeast/run_config.json": {
+    "bytes": 936,
+    "sha256": "2d0efc51537a054e75b8fbd1348d1139fb4467e22fb974ae8109e0abafcd7cf7",
+    "data": false
+  },
+  "comparison_models/lstm/05_SE_Southeast/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "364d7c656cea6e6ea910f64fda34750f5d337f02ef5b08c2ddd397e53fbf60aa",
+    "data": false
+  },
+  "comparison_models/lstm/05_SE_Southeast/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "e8ed7f65d9eb6f7f0ca4f2540bce32c5b190a0b4e83d61d215580d52f1ea49bc",
+    "data": false
+  },
+  "comparison_models/lstm/05_SE_Southeast/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "4148e32a3875b7fdf9c296301dd6d5f62adf1e0ede801598415a90fbc6f8629d",
+    "data": false
+  },
+  "comparison_models/lstm/05_SE_Southeast/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "7197324f901036734d61e1cfb051da100d92d4b0fd1e64572a545486b8becbf6",
+    "data": false
+  },
+  "comparison_models/lstm/05_SE_Southeast/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "cfeb7af619ba19d2d7f34fbb45087903acda120386de34e047f38890ce70a406",
+    "data": false
+  },
+  "comparison_models/lstm/05_SE_Southeast/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "23d34b030a4b1bc6b86b5edc7fa376bf71c89226097cd9c4f0266f17eb4d9b1e",
+    "data": false
+  },
+  "comparison_models/patchtst/02_TEN_Tennessee/complexity.json": {
+    "bytes": 730,
+    "sha256": "71f1c8f00a15da8368555f0fc831f12786e06f4f882945604b61e7192ab3496f",
+    "data": false
+  },
+  "comparison_models/patchtst/02_TEN_Tennessee/model.pt": {
+    "bytes": 1526161,
+    "sha256": "3019688574dbb6c6b20767bfef0c29613408d36726224a022387cae3361ce449",
+    "data": false
+  },
+  "comparison_models/patchtst/02_TEN_Tennessee/run_config.json": {
+    "bytes": 1044,
+    "sha256": "e63f82b373d5b0c0548ec62012f7d11ae966f85d4f6935f54ac59e1c9119b6ad",
+    "data": false
+  },
+  "comparison_models/patchtst/02_TEN_Tennessee/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "c7155ba8147b4c3c2d2a48ac97b1ad543db024c9d7b6e131ebb89b79c16e74b8",
+    "data": false
+  },
+  "comparison_models/patchtst/02_TEN_Tennessee/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "106b3845f74dfd0ac1c4973bed03ba2b5869a33bbcee584f0566cdddfbb4b117",
+    "data": false
+  },
+  "comparison_models/patchtst/02_TEN_Tennessee/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "ed8d5e622fd36ca75af6c0cb04f75cccb45de402fb0b86e4078b2bcd3ace3115",
+    "data": false
+  },
+  "comparison_models/patchtst/02_TEN_Tennessee/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "521a577fd2756df9fc3f2c02089fa14c342a3985b8a58e67246566d591b713bb",
+    "data": false
+  },
+  "comparison_models/patchtst/02_TEN_Tennessee/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "9d86eea5bf1d11211ed8242721f9af3aff6e5da4ed263e2d0614df9c2ea2be0b",
+    "data": false
+  },
+  "comparison_models/patchtst/02_TEN_Tennessee/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e304d0e66e4e0790883ec02526148b18785cf9dba22fc948f0bf4cfa97f80e5d",
+    "data": false
+  },
+  "comparison_models/patchtst/03_CENT_Central/complexity.json": {
+    "bytes": 728,
+    "sha256": "ce98cd2675a1dd67786da5b7ebf294fa3c84101bb7edd94aa21e08c615567746",
+    "data": false
+  },
+  "comparison_models/patchtst/03_CENT_Central/model.pt": {
+    "bytes": 1526161,
+    "sha256": "e476f8be1f30a953b72fa4e70197beb02ed3ab2f04d8a7f87eaa7f56af8d6be0",
+    "data": false
+  },
+  "comparison_models/patchtst/03_CENT_Central/run_config.json": {
+    "bytes": 1043,
+    "sha256": "ac7cfe4dec77c7a81caddabdde5dbb5bffc7f70e05579558f619e91b6e1ff8da",
+    "data": false
+  },
+  "comparison_models/patchtst/03_CENT_Central/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "5f9bf3e3ec118c2dd647ed2be26aaff00ae39cc3c0d447a92d9b38561c0318e8",
+    "data": false
+  },
+  "comparison_models/patchtst/03_CENT_Central/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "c5c48c2a876420c7216b3e454f6b4e0b030f533e8d7e0d0b0cb345673dc6d1f6",
+    "data": false
+  },
+  "comparison_models/patchtst/03_CENT_Central/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "60a8f851fb4f04a55b020136a261d9315de2d5d1cc8ce78d0f374d6b1988cfc7",
+    "data": false
+  },
+  "comparison_models/patchtst/03_CENT_Central/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "fe182bb1a5faad21f76e42cff5da8537ad24f074360ceb363c3e334bd60c38cb",
+    "data": false
+  },
+  "comparison_models/patchtst/03_CENT_Central/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "78c36461c4d1c9bafdb8caae8c9161e5edf255392dd04d41b5901e0aeef29fe6",
+    "data": false
+  },
+  "comparison_models/patchtst/03_CENT_Central/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e8a846838b5b0534a2d2b17ecc3e448fe1fa16a94fa47f0e1bd603be7b44589f",
+    "data": false
+  },
+  "comparison_models/patchtst/05_SE_Southeast/complexity.json": {
+    "bytes": 728,
+    "sha256": "c416eb78f9e50f1aa3a01fa7ac831ecf8db62ac3e7014a1bd73ff2606bf18026",
+    "data": false
+  },
+  "comparison_models/patchtst/05_SE_Southeast/model.pt": {
+    "bytes": 1526161,
+    "sha256": "56a98056c058a9da31588f5846305096e28fa66b9c6bee7bcef803ff6e0f7d6c",
+    "data": false
+  },
+  "comparison_models/patchtst/05_SE_Southeast/run_config.json": {
+    "bytes": 1043,
+    "sha256": "e4690ec96b3b01a95cb7941c7fe67c54532b9f880f3d6da736ba5e858a7017d1",
+    "data": false
+  },
+  "comparison_models/patchtst/05_SE_Southeast/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "95db34242b8bb6ce8bef414d22284288c6af408318fddf84e3dad34f379001a7",
+    "data": false
+  },
+  "comparison_models/patchtst/05_SE_Southeast/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "3a8228c29c3a74048e4b75ec7b7e8a10ce2a54741ab1eba630ce0ca26f2c521a",
+    "data": false
+  },
+  "comparison_models/patchtst/05_SE_Southeast/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "4148e32a3875b7fdf9c296301dd6d5f62adf1e0ede801598415a90fbc6f8629d",
+    "data": false
+  },
+  "comparison_models/patchtst/05_SE_Southeast/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "6c5e8c2b68b1d9da557395acba860ac546b9acda971cc1c35aa9716cc32a0577",
+    "data": false
+  },
+  "comparison_models/patchtst/05_SE_Southeast/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "22f88a8f200c0e24497ed69181bab11813c7625e118507156267bd5e67695d41",
+    "data": false
+  },
+  "comparison_models/patchtst/05_SE_Southeast/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "23d34b030a4b1bc6b86b5edc7fa376bf71c89226097cd9c4f0266f17eb4d9b1e",
+    "data": false
+  },
+  "comparison_models/tcn/02_TEN_Tennessee/complexity.json": {
+    "bytes": 714,
+    "sha256": "1d1863749777663f5aff5ee693eac37cab5c80002a8bb8354b290953b0ed911d",
+    "data": false
+  },
+  "comparison_models/tcn/02_TEN_Tennessee/model.pt": {
+    "bytes": 202440,
+    "sha256": "e84e1dd434c45d698c266e6fa4ee2deda040b8eb78a37286e2ee597f5c824ae1",
+    "data": false
+  },
+  "comparison_models/tcn/02_TEN_Tennessee/run_config.json": {
+    "bytes": 918,
+    "sha256": "ac8c60d77526b3e0bc4842e9ecc62d464a5889b9bbeb79ed84c011e01aa50e84",
+    "data": false
+  },
+  "comparison_models/tcn/02_TEN_Tennessee/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "2706db537918db10dc577f6d0fe5b31f1e56647a6f61da474e451f24e2df18d2",
+    "data": false
+  },
+  "comparison_models/tcn/02_TEN_Tennessee/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "8548681130d158f95fabca0ddcc2475d47fa4ba2d25e0968038bd6e79a242607",
+    "data": false
+  },
+  "comparison_models/tcn/02_TEN_Tennessee/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "ed8d5e622fd36ca75af6c0cb04f75cccb45de402fb0b86e4078b2bcd3ace3115",
+    "data": false
+  },
+  "comparison_models/tcn/02_TEN_Tennessee/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "2fc618ea81661e87ce7ff3bd9b715572cb7f6c54d281a5ddf8d37288f46b4134",
+    "data": false
+  },
+  "comparison_models/tcn/02_TEN_Tennessee/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "e462767d3ddfb09449740f5ffa6e4ac72e0e57914f1861a3036ad1f594d5f14a",
+    "data": false
+  },
+  "comparison_models/tcn/02_TEN_Tennessee/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e304d0e66e4e0790883ec02526148b18785cf9dba22fc948f0bf4cfa97f80e5d",
+    "data": false
+  },
+  "comparison_models/tcn/03_CENT_Central/complexity.json": {
+    "bytes": 712,
+    "sha256": "381d72f62d25d6b99c141c0de78411e7c9413cd318dc64afee8ef046b84432cc",
+    "data": false
+  },
+  "comparison_models/tcn/03_CENT_Central/model.pt": {
+    "bytes": 202440,
+    "sha256": "953ac0d5e8fa53e9eae42b343c478b2d3de44bad83d0a22c3a904623c6d141eb",
+    "data": false
+  },
+  "comparison_models/tcn/03_CENT_Central/run_config.json": {
+    "bytes": 917,
+    "sha256": "9dff9be9e5b9bb707b9ac5cd065d61d566913e927ebcdd80c6e42f5d57d7cbe9",
+    "data": false
+  },
+  "comparison_models/tcn/03_CENT_Central/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "7418e50d99408e3496c2e213106703ac0442865e2579f7190949378d31eb0a4e",
+    "data": false
+  },
+  "comparison_models/tcn/03_CENT_Central/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "01142e5b24d9da4d7ce9fec48340443f16c8ba7291787e964387a26d9abb9d97",
+    "data": false
+  },
+  "comparison_models/tcn/03_CENT_Central/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "60a8f851fb4f04a55b020136a261d9315de2d5d1cc8ce78d0f374d6b1988cfc7",
+    "data": false
+  },
+  "comparison_models/tcn/03_CENT_Central/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "65e4f5acbbdf8d418a85f518e9007bac5a7ec6507e5ab8ac0bd8881f3711f0d7",
+    "data": false
+  },
+  "comparison_models/tcn/03_CENT_Central/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "d293dddf25e61321a62b47867c34ac292217166d84e6c911261e0720c50e7441",
+    "data": false
+  },
+  "comparison_models/tcn/03_CENT_Central/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e8a846838b5b0534a2d2b17ecc3e448fe1fa16a94fa47f0e1bd603be7b44589f",
+    "data": false
+  },
+  "comparison_models/tcn/05_SE_Southeast/complexity.json": {
+    "bytes": 712,
+    "sha256": "2e2af4fd1df967c03cccad570780fc29ab42179fc33ebdf06996efadd0e9cea2",
+    "data": false
+  },
+  "comparison_models/tcn/05_SE_Southeast/model.pt": {
+    "bytes": 202440,
+    "sha256": "ba3f31a7962d4a27727f59bd2b96782c36f9b58ea4a7b04d2766a212577b00ba",
+    "data": false
+  },
+  "comparison_models/tcn/05_SE_Southeast/run_config.json": {
+    "bytes": 917,
+    "sha256": "c8820ab8997a48b47b851cad091a7b729228df09ec4852610924fb51015e04b6",
+    "data": false
+  },
+  "comparison_models/tcn/05_SE_Southeast/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "bd30079d84abde27312e96e443a7a6dd664c589bafbe13d4eb6c0947a4fa1362",
+    "data": false
+  },
+  "comparison_models/tcn/05_SE_Southeast/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "e32040829a70748c7d1f547f2af7ffcda814df88c8ae32c74186d831f81e31d2",
+    "data": false
+  },
+  "comparison_models/tcn/05_SE_Southeast/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "4148e32a3875b7fdf9c296301dd6d5f62adf1e0ede801598415a90fbc6f8629d",
+    "data": false
+  },
+  "comparison_models/tcn/05_SE_Southeast/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "9825da8ce2d7f8cc93aef133430ea82982d1cda09d9649eab26df53b8e14696a",
+    "data": false
+  },
+  "comparison_models/tcn/05_SE_Southeast/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "8ba0e1b9aa8b121cb916078429d13ec843be3a7e1b4e121a108aad14e12b3aad",
+    "data": false
+  },
+  "comparison_models/tcn/05_SE_Southeast/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "23d34b030a4b1bc6b86b5edc7fa376bf71c89226097cd9c4f0266f17eb4d9b1e",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/02_TEN_Tennessee/edrvfl_model.pkl": {
+    "bytes": 23776076,
+    "sha256": "796ccd6424f2b253fe7d7468473e9991f0c30354d2cf7d7b6fa138c51d8284c2",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/02_TEN_Tennessee/feature_mean.npy": {
+    "bytes": 4352,
+    "sha256": "d27fb89a7dca74c5399236248d48b3a492ff3ac37de118d0e85da2a87f60cb2a",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/02_TEN_Tennessee/feature_std.npy": {
+    "bytes": 4352,
+    "sha256": "c3121796ec1556c952201d075d6e7857b3114c4304d4bf975180f00606cc16bf",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/02_TEN_Tennessee/run_config.json": {
+    "bytes": 880,
+    "sha256": "49382bfc7c6360b7218a0a384b833a9aecb5e14cd036d51c793247ff185309e3",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/02_TEN_Tennessee/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "9f3d2dfc9a9f069f4af73099ce75a33ab1679f712df6c99fe65f81369b754316",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/02_TEN_Tennessee/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "376dfd23e74bd96666db388aeb2eca9c0f0dc85f52242fc76124a8f92bfd1da9",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/02_TEN_Tennessee/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "ed8d5e622fd36ca75af6c0cb04f75cccb45de402fb0b86e4078b2bcd3ace3115",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/02_TEN_Tennessee/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e6a0dcf1764dc09bdd22e99882e769a3f1c69bb00b48723438658a5df327b44e",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/02_TEN_Tennessee/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "519e8f1e797411b3ecb6c5dc51b4903b1c6a4ada618ccc1921b7f9210873a187",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/02_TEN_Tennessee/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e304d0e66e4e0790883ec02526148b18785cf9dba22fc948f0bf4cfa97f80e5d",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/03_CENT_Central/edrvfl_model.pkl": {
+    "bytes": 23776078,
+    "sha256": "b3feb8d88480cbed24a9fc801040b41612963ad2530a42b1524a7e5fc77abd1f",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/03_CENT_Central/feature_mean.npy": {
+    "bytes": 4352,
+    "sha256": "b93c681e294b490f2f86dab5a8aa5923acbb72f6577ce1df7720227e855de001",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/03_CENT_Central/feature_std.npy": {
+    "bytes": 4352,
+    "sha256": "a27f70e04b2f6d11841a40adeb2d23d53a93cedb6987e611a8a24187882f031d",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/03_CENT_Central/run_config.json": {
+    "bytes": 880,
+    "sha256": "49382bfc7c6360b7218a0a384b833a9aecb5e14cd036d51c793247ff185309e3",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/03_CENT_Central/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "ff2b584af8e8d85d3a18b9ef0c8a31d373e3fc098fc08a3c563318d05c5feaf6",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/03_CENT_Central/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "56f68b982d81f86cbbf0f56c9f1a962f19a1f223c5fe5d07ac5ce1d91e884afd",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/03_CENT_Central/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "60a8f851fb4f04a55b020136a261d9315de2d5d1cc8ce78d0f374d6b1988cfc7",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/03_CENT_Central/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "84de798a9eab1bade219b4ecbbe83e7f0458d3892cde3ef45ced86cb17b0b53b",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/03_CENT_Central/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "da3a665515e436d8b3f015fd73cddb35a402697231aad6b8a7b425c949c69e35",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/03_CENT_Central/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e8a846838b5b0534a2d2b17ecc3e448fe1fa16a94fa47f0e1bd603be7b44589f",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/05_SE_Southeast/edrvfl_model.pkl": {
+    "bytes": 23776078,
+    "sha256": "917eee6a584f1f534860ca1df57308aba41fc68ea482cf624030b7ec6c3b9364",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/05_SE_Southeast/feature_mean.npy": {
+    "bytes": 4352,
+    "sha256": "b6f54d5da6dac71c0b4f9ee1c1e3694826add4f8e30f63598c26cababfe00c3d",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/05_SE_Southeast/feature_std.npy": {
+    "bytes": 4352,
+    "sha256": "aeb1f81751592501d507981b04be1602e228b9fff8092207a129e56d5d14bd1a",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/05_SE_Southeast/run_config.json": {
+    "bytes": 880,
+    "sha256": "49382bfc7c6360b7218a0a384b833a9aecb5e14cd036d51c793247ff185309e3",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/05_SE_Southeast/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "e00e904347fe8f518f018d32540c2f5555c1a7e0ee61a98ed002043f62afed21",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/05_SE_Southeast/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "9ffc1e962d86a54dd595ed7a1e93ed8531427603b59096f063add7b7c2a014e3",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/05_SE_Southeast/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "4148e32a3875b7fdf9c296301dd6d5f62adf1e0ede801598415a90fbc6f8629d",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/05_SE_Southeast/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "ec1e985ba3a45c77753b80c74333fbf7ae0a7a8bb5de5108695fef443f63dfc1",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/05_SE_Southeast/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "c75ff4537d353a54dbdf647b35d3eb9fe2c29cf2bb2b6cfd095e817131b21ae4",
+    "data": false
+  },
+  "Abalation/A1_edRVFL_backbone/05_SE_Southeast/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "23d34b030a4b1bc6b86b5edc7fa376bf71c89226097cd9c4f0266f17eb4d9b1e",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/02_TEN_Tennessee/edrvfl_model.pkl": {
+    "bytes": 25617348,
+    "sha256": "c1c331060b606d2396dfd7f57f22fc8b8ad358080e2bd17bfff14b1bb8637c50",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/02_TEN_Tennessee/feature_mean.npy": {
+    "bytes": 4824,
+    "sha256": "02b04af8c842b022aa5d88f353bfdb19e9b9bff91e987aadfab5160c5a904c2c",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/02_TEN_Tennessee/feature_std.npy": {
+    "bytes": 4824,
+    "sha256": "381a41e461b7f84d3e96182ebce0d181954b2ef1a282e61d49e31ffc50756bb0",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/02_TEN_Tennessee/run_config.json": {
+    "bytes": 892,
+    "sha256": "13e5698cd391fe976a585e539e9b2f6cd01548c814220f194b8aabe7688515a4",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/02_TEN_Tennessee/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "8042a626bde26bcf667fe9ab5de561630032236b918793c3340d9b9871ee4e7d",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/02_TEN_Tennessee/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "39d8da6d132e27f5e8d7849be679a6b8dee53a0a8fe9030dd3a1647ea33d3e7f",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/02_TEN_Tennessee/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "ed8d5e622fd36ca75af6c0cb04f75cccb45de402fb0b86e4078b2bcd3ace3115",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/02_TEN_Tennessee/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "989522495f2575830e3578a449eb726bd7b405d8ffb82d2d60a4a8d8d1fee93f",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/02_TEN_Tennessee/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "4fc48c2a736ab65ab58740f6ee4df6d0bd130b2670606187eaa6bae0946dfe5d",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/02_TEN_Tennessee/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e304d0e66e4e0790883ec02526148b18785cf9dba22fc948f0bf4cfa97f80e5d",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/03_CENT_Central/edrvfl_model.pkl": {
+    "bytes": 25617350,
+    "sha256": "a45b1250cd04d992277a1da8bd10255276bbe3799f81224ec7bdb18f0ca7a439",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/03_CENT_Central/feature_mean.npy": {
+    "bytes": 4824,
+    "sha256": "59b455546ea37a0e0ee5ce2021165d5eea94be9997f4bbbfc4c8c077c37dc589",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/03_CENT_Central/feature_std.npy": {
+    "bytes": 4824,
+    "sha256": "96fd4b9016dd608cb2edd15469355fdf2370661b5d0eef9e8a301df91bce4c8c",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/03_CENT_Central/run_config.json": {
+    "bytes": 892,
+    "sha256": "13e5698cd391fe976a585e539e9b2f6cd01548c814220f194b8aabe7688515a4",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/03_CENT_Central/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "86164e67327ca07df1627eb4011c3108a25b16d579fc0ae480f0ffeb64ac37e6",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/03_CENT_Central/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "8323872bec4862c7926b9f0601f023ae37fe4a78546a918fe19c343aa223adfc",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/03_CENT_Central/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "60a8f851fb4f04a55b020136a261d9315de2d5d1cc8ce78d0f374d6b1988cfc7",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/03_CENT_Central/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "db77fae499d12fcea4a70299f0cda2dbb9029e69d7c07ecba326da10e7227547",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/03_CENT_Central/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "76c13a75a5ec9c5d19b26d63bebc5a4f17189ede6de39849fc2a782194d9149f",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/03_CENT_Central/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e8a846838b5b0534a2d2b17ecc3e448fe1fa16a94fa47f0e1bd603be7b44589f",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/05_SE_Southeast/edrvfl_model.pkl": {
+    "bytes": 25617350,
+    "sha256": "f652772552eb66db829e19e2186750deff4867bf2b1058ae2d261917d04794df",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/05_SE_Southeast/feature_mean.npy": {
+    "bytes": 4824,
+    "sha256": "be222caa7c27d379c1d57f4102a4c7511be2d54c0ab2c3af177f81daeb88ee2e",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/05_SE_Southeast/feature_std.npy": {
+    "bytes": 4824,
+    "sha256": "ac59f18f44d13db88ce8c9610c1d588702756761d68330d76112bb234147cc16",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/05_SE_Southeast/run_config.json": {
+    "bytes": 892,
+    "sha256": "13e5698cd391fe976a585e539e9b2f6cd01548c814220f194b8aabe7688515a4",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/05_SE_Southeast/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "caa172f505379d0218dba9cfcd7137c9302f6964445900845c24f253f24b753e",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/05_SE_Southeast/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "ccbe91c53f05bde2d26650f58369ffcf682df90e00cfb80639f5e67e1eab72f9",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/05_SE_Southeast/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "4148e32a3875b7fdf9c296301dd6d5f62adf1e0ede801598415a90fbc6f8629d",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/05_SE_Southeast/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "f72e00e2e3d38ff02068bee9a74fc52d2331bbaebe2e40aca31f92a45fc8668b",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/05_SE_Southeast/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "956dae460c6f77cf9975f8b90a271f04f451418c06689e991f158c0340d3237e",
+    "data": false
+  },
+  "Abalation/A2_edRVFL_selected_features/05_SE_Southeast/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "23d34b030a4b1bc6b86b5edc7fa376bf71c89226097cd9c4f0266f17eb4d9b1e",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/02_TEN_Tennessee/edrvfl_model.pkl": {
+    "bytes": 51238778,
+    "sha256": "52ad851ee02d124858df4998da79b3f896571458d11a00001f1550f6c20fefe3",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/02_TEN_Tennessee/feature_mean.npy": {
+    "bytes": 4824,
+    "sha256": "02b04af8c842b022aa5d88f353bfdb19e9b9bff91e987aadfab5160c5a904c2c",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/02_TEN_Tennessee/feature_std.npy": {
+    "bytes": 4824,
+    "sha256": "381a41e461b7f84d3e96182ebce0d181954b2ef1a282e61d49e31ffc50756bb0",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/02_TEN_Tennessee/run_config.json": {
+    "bytes": 902,
+    "sha256": "faeddb4bf0f566377c1dea06cfd5ae2f92b62e5501f318923cfc8237992b728f",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/02_TEN_Tennessee/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "13a41c564559d71bab80bcf114e165e994fd5b9aca7eb94f02cac5582119ae42",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/02_TEN_Tennessee/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "0802978e7f1826f438500eca2ba8b5a1c3d0bfa340b6acdffeed573c41dddd1b",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/02_TEN_Tennessee/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "ed8d5e622fd36ca75af6c0cb04f75cccb45de402fb0b86e4078b2bcd3ace3115",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/02_TEN_Tennessee/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "c084e5286905120d135f2def95a176405ded4ac2e4bf520ff3dfa652a8838c97",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/02_TEN_Tennessee/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "321dcd9fb542d20294809136be9fb01616de80454bec2a2412dd42d3c585ce51",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/02_TEN_Tennessee/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e304d0e66e4e0790883ec02526148b18785cf9dba22fc948f0bf4cfa97f80e5d",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/03_CENT_Central/edrvfl_model.pkl": {
+    "bytes": 51238771,
+    "sha256": "8012909ea5cf71f8cbb5f5dabfea8246d1fc7a88aea8d5aa90ff3f3bd906ee74",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/03_CENT_Central/feature_mean.npy": {
+    "bytes": 4824,
+    "sha256": "59b455546ea37a0e0ee5ce2021165d5eea94be9997f4bbbfc4c8c077c37dc589",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/03_CENT_Central/feature_std.npy": {
+    "bytes": 4824,
+    "sha256": "96fd4b9016dd608cb2edd15469355fdf2370661b5d0eef9e8a301df91bce4c8c",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/03_CENT_Central/run_config.json": {
+    "bytes": 902,
+    "sha256": "faeddb4bf0f566377c1dea06cfd5ae2f92b62e5501f318923cfc8237992b728f",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/03_CENT_Central/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "611974c6594ddf01026f767250b2514ecfd729488e3998baf4c55061ce148cf8",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/03_CENT_Central/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "6c6a1e9cf630e1b6bdb4db0842a93a7a6f1d2e8ac608f91f2ff6c1ebbdc165e9",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/03_CENT_Central/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "60a8f851fb4f04a55b020136a261d9315de2d5d1cc8ce78d0f374d6b1988cfc7",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/03_CENT_Central/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "37b865a846a4ae245895a14a07362bce21d1272fa2363577767c15ebbe998dda",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/03_CENT_Central/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "6cc304e00ca962f516c705cf0c6abb226b85c154b0369b2be8adf51a37b4a3ee",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/03_CENT_Central/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e8a846838b5b0534a2d2b17ecc3e448fe1fa16a94fa47f0e1bd603be7b44589f",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/05_SE_Southeast/edrvfl_model.pkl": {
+    "bytes": 51238744,
+    "sha256": "5c37921ac4cc0b9c53d06de8a57e279dbb61f735d829aa836a813060aef55e26",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/05_SE_Southeast/feature_mean.npy": {
+    "bytes": 4824,
+    "sha256": "be222caa7c27d379c1d57f4102a4c7511be2d54c0ab2c3af177f81daeb88ee2e",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/05_SE_Southeast/feature_std.npy": {
+    "bytes": 4824,
+    "sha256": "ac59f18f44d13db88ce8c9610c1d588702756761d68330d76112bb234147cc16",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/05_SE_Southeast/run_config.json": {
+    "bytes": 902,
+    "sha256": "faeddb4bf0f566377c1dea06cfd5ae2f92b62e5501f318923cfc8237992b728f",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/05_SE_Southeast/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "b2f36823544884be8e3a058c1d17d5a0e42bce86bada98cc437054e29993fd24",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/05_SE_Southeast/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "fe66c2e885479a44e0c60515655a0192fcba4a7b201fea3f4a2c020a4f64d45d",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/05_SE_Southeast/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "4148e32a3875b7fdf9c296301dd6d5f62adf1e0ede801598415a90fbc6f8629d",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/05_SE_Southeast/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "a1623c2a103900aea35dfcac864fc5864dfeef42dca2c7a77c83830c0b9e6987",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/05_SE_Southeast/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "de1656098887b1a954310259e064acdd5d7aafe96b02c9be5ca30145ba7f4a3e",
+    "data": false
+  },
+  "Abalation/A3_PRR_edRVFL/05_SE_Southeast/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "23d34b030a4b1bc6b86b5edc7fa376bf71c89226097cd9c4f0266f17eb4d9b1e",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/base_prr_edrvfl_model.pkl": {
+    "bytes": 58427349,
+    "sha256": "386318f4aa50d1c8521a2e018d036d19e37cabfcd1379ff38aea840c7fc26f91",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/feature_mean.npy": {
+    "bytes": 4824,
+    "sha256": "02b04af8c842b022aa5d88f353bfdb19e9b9bff91e987aadfab5160c5a904c2c",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/feature_std.npy": {
+    "bytes": 4824,
+    "sha256": "381a41e461b7f84d3e96182ebce0d181954b2ef1a282e61d49e31ffc50756bb0",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/lstm_residual_model.pt": {
+    "bytes": 297912,
+    "sha256": "7496d3fb8292f1560ef408ac786d7f5922b3f5c13eea0fc1358dd8f5d2ec9db2",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/run_config.json": {
+    "bytes": 2190,
+    "sha256": "15c184427a93b6c4a26c3c0beb5a905e45a00b357638fcded8e6987b4e18326c",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/test_base_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "9af05626cc782a2d4f769ded3cb27ae1301c058bc7e28c37903dce64d663cb2b",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/test_lstm_direction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "71f80e405f79394197b5241ab7381db2e16b1acc2d726f47cd4f1c4ed5c6224c",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/test_lstm_magnitude_norm.npy": {
+    "bytes": 17288,
+    "sha256": "66a5e4e6cec7f4fe8537849ca709d3f613bfef8b2f32be8d921e8723e298d05c",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/test_lstm_residual_hat_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "e66125bcd11e8002e75185add862989fa652d5f622583903f59887d1e42eb8c9",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/test_lstm_residual_hat_norm.npy": {
+    "bytes": 17288,
+    "sha256": "5523ae99ad17c8b13a94ce400755a84018291e43ed830fe20e155ef598ee6cda",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "0bf6f331cd271b925d567d724aa6142f4f79457f1720073ad9d30eee4f6c7f33",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "9d04c36f5b0e79ea430e936846e34897c44912778d01ef5073d769849a3fb474",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "ed8d5e622fd36ca75af6c0cb04f75cccb45de402fb0b86e4078b2bcd3ace3115",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/val_base_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "9e657dc1c9056d2958326c0e5fa5af5f405be3b83e4b9dd9db4e93f9e7019aa2",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/val_lstm_direction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "9eb63fdfebe2e7cca3ab9cd34e2f2b17c7e6308d0a3c5df9ae69f9eb4c127a61",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/val_lstm_magnitude_norm.npy": {
+    "bytes": 17264,
+    "sha256": "36e76dccc490cd9d389b1eaae0406eed70170aca6f77733a48ff7e4beb81c555",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/val_lstm_residual_hat_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "04ec0ae6e1e0bd403a471f6e5c84ebd0f6c607209eba1266ac3af70e00f8311a",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/val_lstm_residual_hat_norm.npy": {
+    "bytes": 17264,
+    "sha256": "2ef8e9bbac720f0a7bab6479c94b55bd4816bd6b89164fb4a51ff9c26abf850f",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "1f3e115b7624f0c3fec85f7a48d475a9094b03d0933829fc0a0e94eda2e59a9e",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "8f29b5cc6caf88a156e60f18a7d509645c8fe9ffdefa45f1db18eefa461775da",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/02_TEN_Tennessee/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e304d0e66e4e0790883ec02526148b18785cf9dba22fc948f0bf4cfa97f80e5d",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/base_prr_edrvfl_model.pkl": {
+    "bytes": 57828432,
+    "sha256": "5c0f22030cb58f9d199d03ef341730d10c8cf55e783f254c1b170f6eb3f58cd4",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/feature_mean.npy": {
+    "bytes": 4824,
+    "sha256": "59b455546ea37a0e0ee5ce2021165d5eea94be9997f4bbbfc4c8c077c37dc589",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/feature_std.npy": {
+    "bytes": 4824,
+    "sha256": "96fd4b9016dd608cb2edd15469355fdf2370661b5d0eef9e8a301df91bce4c8c",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/lstm_residual_model.pt": {
+    "bytes": 297912,
+    "sha256": "4f3d2b893a142ed27beb338fb4832bec646feb922edefafd6850e637d94db50f",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/run_config.json": {
+    "bytes": 2190,
+    "sha256": "15c184427a93b6c4a26c3c0beb5a905e45a00b357638fcded8e6987b4e18326c",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/test_base_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "62fc5cd791ce80c423a24979a5e94c76294a72ada77acd2d60411cd864b09d68",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/test_lstm_direction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "117d595d81c8d1623b846fa24a0b6f4a541bae73485c57017b595269d07b346f",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/test_lstm_magnitude_norm.npy": {
+    "bytes": 17288,
+    "sha256": "8c55f813ed123bd58bcf441153a92dfd40cf5fc7eb58ce3281a092c30f9beac1",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/test_lstm_residual_hat_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "cf5ed066e410eb6ae8f194b23d5affef72ee2b0a71c8348cf44bd8a781eebb73",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/test_lstm_residual_hat_norm.npy": {
+    "bytes": 17288,
+    "sha256": "597e3c34a2fcdda300675c11393958b12e522641a13e13267d4d33252ac39626",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "88a57c0208931c83c6f59853b6a3d0b6a525b97ddf1f0631a202ae494a82bee2",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "79e85c4110ef270759e77a58e7ad2ed2923f57f6775f27b58177d9a1bf95f5ab",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "60a8f851fb4f04a55b020136a261d9315de2d5d1cc8ce78d0f374d6b1988cfc7",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/val_base_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "aba9b7f7fb81b15375305ff7d430e04d05b27de91ac9572d71c4df5333a7b0ea",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/val_lstm_direction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "bd31010ee0b1b29482c0a44e2d2298c74b399362b0424a34eb8da27edfdf907e",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/val_lstm_magnitude_norm.npy": {
+    "bytes": 17264,
+    "sha256": "8283b828a0155d4e553428fee95ef72c6af0f4dd685c202fe0cea55815b93ed8",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/val_lstm_residual_hat_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "f8359c710f56aa9c1e0ecc70f6c20fc5bde3eb72c57672c954dfb06daea00919",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/val_lstm_residual_hat_norm.npy": {
+    "bytes": 17264,
+    "sha256": "bda616c3db58492a59c567b044a45b079e472f625c3e15514a45624844523dcb",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "bd0425e7a98ae7e57b6d3dc86f4272a4e83c39fd5fdd402b3b8a1ef8b520af4e",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "86daf8dd436db06dda7854c6601f5d7313070904e0a164c1a9413015c5dc7aa2",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/03_CENT_Central/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e8a846838b5b0534a2d2b17ecc3e448fe1fa16a94fa47f0e1bd603be7b44589f",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/base_prr_edrvfl_model.pkl": {
+    "bytes": 56031179,
+    "sha256": "4b2c901cc2b1fdfbd8e7b2debbb0f914c81617426815292b022c29abafd02d1a",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/feature_mean.npy": {
+    "bytes": 4824,
+    "sha256": "be222caa7c27d379c1d57f4102a4c7511be2d54c0ab2c3af177f81daeb88ee2e",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/feature_std.npy": {
+    "bytes": 4824,
+    "sha256": "ac59f18f44d13db88ce8c9610c1d588702756761d68330d76112bb234147cc16",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/lstm_residual_model.pt": {
+    "bytes": 297912,
+    "sha256": "0af227078d253cc16aa367eeee0f4d5e8393c13ab7aa9c6fc33cbe43a38e97bd",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/run_config.json": {
+    "bytes": 2190,
+    "sha256": "15c184427a93b6c4a26c3c0beb5a905e45a00b357638fcded8e6987b4e18326c",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/test_base_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "f7d5d4b494877c9e3f2a68217f8b5857a28af01f28402b134eed7efe14d4f76f",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/test_lstm_direction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "a8e5ebde40b56bace63afff336b6672d2ee4296d4bf4d60fed163150aa048c7e",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/test_lstm_magnitude_norm.npy": {
+    "bytes": 17288,
+    "sha256": "464fc3077434fe43411f94f7afccd28695f37f2f1e5ac6669d62afe59411212e",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/test_lstm_residual_hat_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "1fa0d271089fd5a4ff299ae3e59d2922d2461bf703a4a986870d7f7ed3276e9f",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/test_lstm_residual_hat_norm.npy": {
+    "bytes": 17288,
+    "sha256": "bc485985d27d810ffa95734b61e622f9502c5ed92329d6987944c5b89451f56d",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "d267d12c160f2996227f6fd345ec11ea4e79a127e0c6d3e8d2241a897e79ed28",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "4dc5bb1ffb3707b55dac07f80e592ece7690ffd6e16f62964cfd1d02a89e82c5",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "4148e32a3875b7fdf9c296301dd6d5f62adf1e0ede801598415a90fbc6f8629d",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/val_base_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "c109cb6624e551d09ba94331b71e4c90e52c2fb56f7e0443bacfb0f950cc8a5c",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/val_lstm_direction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "c439423acd59aa86db86d7748c55b011d768fced71ce909439d7a90461f16ce6",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/val_lstm_magnitude_norm.npy": {
+    "bytes": 17264,
+    "sha256": "d4a8c1211401b6a91f8db0c4eb74acf53eb0b02feccede72277ffede6b90a650",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/val_lstm_residual_hat_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "008878ca7febdfd0487bb02ddc53d5310a3f10f3ff05f886f779b5846f85f785",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/val_lstm_residual_hat_norm.npy": {
+    "bytes": 17264,
+    "sha256": "b125ca3e448345d08566bc574a29a98e10d938eb490772d9a4abc483b420dc15",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "db56986944e527a198a1ef26f08574bc6f036993cbc72eae4dbfe2862a1bd6bc",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "bc4cbc8c231158f56b537926390fce85eef46fa42d12572bbac1e3fe5c34d91a",
+    "data": false
+  },
+  "Abalation/A5_PRR_edRVFL_RSC_BF_LSTM/05_SE_Southeast/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "23d34b030a4b1bc6b86b5edc7fa376bf71c89226097cd9c4f0266f17eb4d9b1e",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/best_exp_gate_config.json": {
+    "bytes": 504,
+    "sha256": "ab90742f5b01377518e33b934aff4cd455aa28a7a55751b8cc490d7bd40936fe",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/test_base_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "b15bcf1c144714d15c1ff4d093c1d2a02c0d47e4c71f5baa5d7fe461c3a7bbdc",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/test_gamma_exp_gate.npy": {
+    "bytes": 17288,
+    "sha256": "5d4dbaa524c2c06df26f860504bdbc5db1c1daab58ae5bf9a5850c1e4ee505d3",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/test_lstm_residual_hat_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "e66125bcd11e8002e75185add862989fa652d5f622583903f59887d1e42eb8c9",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "8df508b2afba0c2d8df8649214bd76e9a5e2385e03b9a8b9a1e2b5700422106d",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "3532742153a5aa369df4e2a3b90853073a5e37809aa2a3e88ec315576052485c",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "ed8d5e622fd36ca75af6c0cb04f75cccb45de402fb0b86e4078b2bcd3ace3115",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/val_base_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "1cb9afa7c69fcf3db560eaacda35051d12bea28e2eb4956eb4701cf8864e6978",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/val_gamma_exp_gate.npy": {
+    "bytes": 17264,
+    "sha256": "43e3dc232b219e56b5c110b89be9e18d7f033b3045842d2a6d65ea2888e691da",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/val_lstm_residual_hat_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "04ec0ae6e1e0bd403a471f6e5c84ebd0f6c607209eba1266ac3af70e00f8311a",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "79acdb036b7f2169a360dfd77d090ba6dbe829c0a017acb567930b6aa02066eb",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "2bdf32b3a84b4e662a5996fad823cb66503889fbd78aa5ee81373e14ae85b12a",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/02_TEN_Tennessee/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e304d0e66e4e0790883ec02526148b18785cf9dba22fc948f0bf4cfa97f80e5d",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/best_exp_gate_config.json": {
+    "bytes": 502,
+    "sha256": "63067233f6ee3c8eabc53a8abdfde173c476213c8702af82831ea983a582e731",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/test_base_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "6eb2d4b9f9b1ad8b6d7a66ef2ce4ba7ce0a888f048750bdc29044c2013d03135",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/test_gamma_exp_gate.npy": {
+    "bytes": 17288,
+    "sha256": "032d22d41f37082a1ad8a3b349de98b009b0256a372d3f06be3fabe072a91563",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/test_lstm_residual_hat_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "cf5ed066e410eb6ae8f194b23d5affef72ee2b0a71c8348cf44bd8a781eebb73",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "55b79c8da178ccf9e96ddab27afa0ab3695f80b1afac9fb43a12905a798632f8",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "c60aef608d2f02e047a25cb781f4a4f699f2596c90e8ade747677e6247a5c589",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "60a8f851fb4f04a55b020136a261d9315de2d5d1cc8ce78d0f374d6b1988cfc7",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/val_base_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "59e2293b6d948f061fd388e2fd00f3600107f36a5d972da87e22ce9377098839",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/val_gamma_exp_gate.npy": {
+    "bytes": 17264,
+    "sha256": "bfe9ca2a311ae9ae76ea710743fadb59d38312e1014cfebd917823c49f1e38c8",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/val_lstm_residual_hat_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "f8359c710f56aa9c1e0ecc70f6c20fc5bde3eb72c57672c954dfb06daea00919",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "3d752e60ad226f8eb53638a55813f6f7804cf9e6f28c8be6321c62e2505ded43",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "a19a4a00bdcd23c98bc801541824227e56f3e91998287d31cbfc5fdfe1cf16d0",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/03_CENT_Central/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e8a846838b5b0534a2d2b17ecc3e448fe1fa16a94fa47f0e1bd603be7b44589f",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/best_exp_gate_config.json": {
+    "bytes": 503,
+    "sha256": "84913e32ef62195add622c5faee593010de14a85a5925931af15825a2cc959de",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/test_base_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "578d7c6d3ca1bd3cdca7bf51d725a80b4867d86dc04374670a139c7698d55fde",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/test_gamma_exp_gate.npy": {
+    "bytes": 17288,
+    "sha256": "a19d9f6e1761d479040f73d5cfddb19bfce38f79718f79a9430f2f9290912b97",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/test_lstm_residual_hat_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "1fa0d271089fd5a4ff299ae3e59d2922d2461bf703a4a986870d7f7ed3276e9f",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "e046f9f92e93a428355feaf0012cc7b149788b179a70ce2f4dab326d5200f9e9",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "269f579932a415a8d6fe3b87777e28a7f484ed9b2f81cd5f74f2aa76ba166f1f",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "4148e32a3875b7fdf9c296301dd6d5f62adf1e0ede801598415a90fbc6f8629d",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/val_base_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "86c0c66d177a870e9408544207f24b396e53c4d9b183e6637941133add1572f1",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/val_gamma_exp_gate.npy": {
+    "bytes": 17264,
+    "sha256": "d1c41ace286c6a9b8da99db41720e0187d3017616a1266192e9cb7b280656268",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/val_lstm_residual_hat_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "008878ca7febdfd0487bb02ddc53d5310a3f10f3ff05f886f779b5846f85f785",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "ea406b3abbf4b3014238f80b825794a0c2c20c172b1c9582113725433cead21c",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "c85a09578496f40766d22568cfc92c7483f4f268da0da7496c91ba0ae5c5a400",
+    "data": false
+  },
+  "Abalation/A6_PRR_edRVFL_RSC_BF_LSTM_ExpGate/05_SE_Southeast/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "23d34b030a4b1bc6b86b5edc7fa376bf71c89226097cd9c4f0266f17eb4d9b1e",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/best_exp_gate_config.json": {
+    "bytes": 504,
+    "sha256": "ab90742f5b01377518e33b934aff4cd455aa28a7a55751b8cc490d7bd40936fe",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/test_base_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "b15bcf1c144714d15c1ff4d093c1d2a02c0d47e4c71f5baa5d7fe461c3a7bbdc",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/test_gamma_exp_gate.npy": {
+    "bytes": 17288,
+    "sha256": "5d4dbaa524c2c06df26f860504bdbc5db1c1daab58ae5bf9a5850c1e4ee505d3",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/test_lstm_residual_hat_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "e66125bcd11e8002e75185add862989fa652d5f622583903f59887d1e42eb8c9",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "8df508b2afba0c2d8df8649214bd76e9a5e2385e03b9a8b9a1e2b5700422106d",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "3532742153a5aa369df4e2a3b90853073a5e37809aa2a3e88ec315576052485c",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "ed8d5e622fd36ca75af6c0cb04f75cccb45de402fb0b86e4078b2bcd3ace3115",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/val_base_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "1cb9afa7c69fcf3db560eaacda35051d12bea28e2eb4956eb4701cf8864e6978",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/val_gamma_exp_gate.npy": {
+    "bytes": 17264,
+    "sha256": "43e3dc232b219e56b5c110b89be9e18d7f033b3045842d2a6d65ea2888e691da",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/val_lstm_residual_hat_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "04ec0ae6e1e0bd403a471f6e5c84ebd0f6c607209eba1266ac3af70e00f8311a",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "79acdb036b7f2169a360dfd77d090ba6dbe829c0a017acb567930b6aa02066eb",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "2bdf32b3a84b4e662a5996fad823cb66503889fbd78aa5ee81373e14ae85b12a",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/02_TEN_Tennessee/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e304d0e66e4e0790883ec02526148b18785cf9dba22fc948f0bf4cfa97f80e5d",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/best_exp_gate_config.json": {
+    "bytes": 502,
+    "sha256": "63067233f6ee3c8eabc53a8abdfde173c476213c8702af82831ea983a582e731",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/test_base_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "6eb2d4b9f9b1ad8b6d7a66ef2ce4ba7ce0a888f048750bdc29044c2013d03135",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/test_gamma_exp_gate.npy": {
+    "bytes": 17288,
+    "sha256": "032d22d41f37082a1ad8a3b349de98b009b0256a372d3f06be3fabe072a91563",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/test_lstm_residual_hat_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "cf5ed066e410eb6ae8f194b23d5affef72ee2b0a71c8348cf44bd8a781eebb73",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "55b79c8da178ccf9e96ddab27afa0ab3695f80b1afac9fb43a12905a798632f8",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "c60aef608d2f02e047a25cb781f4a4f699f2596c90e8ade747677e6247a5c589",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "60a8f851fb4f04a55b020136a261d9315de2d5d1cc8ce78d0f374d6b1988cfc7",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/val_base_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "59e2293b6d948f061fd388e2fd00f3600107f36a5d972da87e22ce9377098839",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/val_gamma_exp_gate.npy": {
+    "bytes": 17264,
+    "sha256": "bfe9ca2a311ae9ae76ea710743fadb59d38312e1014cfebd917823c49f1e38c8",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/val_lstm_residual_hat_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "f8359c710f56aa9c1e0ecc70f6c20fc5bde3eb72c57672c954dfb06daea00919",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "3d752e60ad226f8eb53638a55813f6f7804cf9e6f28c8be6321c62e2505ded43",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "a19a4a00bdcd23c98bc801541824227e56f3e91998287d31cbfc5fdfe1cf16d0",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/03_CENT_Central/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "e8a846838b5b0534a2d2b17ecc3e448fe1fa16a94fa47f0e1bd603be7b44589f",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/best_exp_gate_config.json": {
+    "bytes": 503,
+    "sha256": "84913e32ef62195add622c5faee593010de14a85a5925931af15825a2cc959de",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/test_base_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "578d7c6d3ca1bd3cdca7bf51d725a80b4867d86dc04374670a139c7698d55fde",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/test_gamma_exp_gate.npy": {
+    "bytes": 17288,
+    "sha256": "a19d9f6e1761d479040f73d5cfddb19bfce38f79718f79a9430f2f9290912b97",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/test_lstm_residual_hat_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "1fa0d271089fd5a4ff299ae3e59d2922d2461bf703a4a986870d7f7ed3276e9f",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "e046f9f92e93a428355feaf0012cc7b149788b179a70ce2f4dab326d5200f9e9",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/test_prediction_norm.npy": {
+    "bytes": 17288,
+    "sha256": "269f579932a415a8d6fe3b87777e28a7f484ed9b2f81cd5f74f2aa76ba166f1f",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/test_true_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "4148e32a3875b7fdf9c296301dd6d5f62adf1e0ede801598415a90fbc6f8629d",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/val_base_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "86c0c66d177a870e9408544207f24b396e53c4d9b183e6637941133add1572f1",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/val_gamma_exp_gate.npy": {
+    "bytes": 17264,
+    "sha256": "d1c41ace286c6a9b8da99db41720e0187d3017616a1266192e9cb7b280656268",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/val_lstm_residual_hat_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "008878ca7febdfd0487bb02ddc53d5310a3f10f3ff05f886f779b5846f85f785",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/val_prediction_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "ea406b3abbf4b3014238f80b825794a0c2c20c172b1c9582113725433cead21c",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/val_prediction_norm.npy": {
+    "bytes": 17264,
+    "sha256": "c85a09578496f40766d22568cfc92c7483f4f268da0da7496c91ba0ae5c5a400",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Final/05_SE_Southeast/val_true_denorm.npy": {
+    "bytes": 17264,
+    "sha256": "23d34b030a4b1bc6b86b5edc7fa376bf71c89226097cd9c4f0266f17eb4d9b1e",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Hyperparameters/best_exp_gate_configs_by_dataset.json": {
+    "bytes": 2926,
+    "sha256": "ad213f74e31bfeaf31acb722f419255aef0a3d153bec283a9cc7b648db736db6",
+    "data": false
+  },
+  "Results/PRR_LSTM_ExpGate_Final/Hyperparameters/best_full_model_hyperparameters_base_lstm.json": {
+    "bytes": 3144,
+    "sha256": "653e8656d1c2438b137da415cc618f4a5f067801e29e9ff9a0f33e0100a0c012",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.1/02_TEN_Tennessee/config.json": {
+    "bytes": 936,
+    "sha256": "f72d15d55c33e09ace86ce40512c7ffdfb8a6a6d055ee20ae8ce0dff25d2d3d7",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.1/02_TEN_Tennessee/feature_mean.npy": {
+    "bytes": 4824,
+    "sha256": "02b04af8c842b022aa5d88f353bfdb19e9b9bff91e987aadfab5160c5a904c2c",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.1/02_TEN_Tennessee/feature_std.npy": {
+    "bytes": 4824,
+    "sha256": "381a41e461b7f84d3e96182ebce0d181954b2ef1a282e61d49e31ffc50756bb0",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.1/02_TEN_Tennessee/model.pkl": {
+    "bytes": 58427350,
+    "sha256": "5b285615bee3fb12bb14a2f0fa2ac0772081b80d11be175a6e913c025a450615",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.1/02_TEN_Tennessee/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "c707027210513a4de9b3164a4c517b4cf7a602cfc414f6afc20df2dbdee98a95",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.1/02_TEN_Tennessee/test_true_denorm.npy": {
+    "bytes": 34448,
+    "sha256": "4b3f4679bcdc83c39f28643fbec9fae61b32347c4439477b1fd991e5d7549c62",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.1/03_CENT_Central/config.json": {
+    "bytes": 934,
+    "sha256": "b4b55df861b99556a59808ba5f5a4cf2e440ae3f18f78f6d81fb8ed71b62ddb9",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.1/03_CENT_Central/feature_mean.npy": {
+    "bytes": 4824,
+    "sha256": "59b455546ea37a0e0ee5ce2021165d5eea94be9997f4bbbfc4c8c077c37dc589",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.1/03_CENT_Central/feature_std.npy": {
+    "bytes": 4824,
+    "sha256": "96fd4b9016dd608cb2edd15469355fdf2370661b5d0eef9e8a301df91bce4c8c",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.1/03_CENT_Central/model.pkl": {
+    "bytes": 57828433,
+    "sha256": "545eacbe023a5cfb447113785379be567869c7cf3c7afe7ef3783ea568657fd2",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.1/03_CENT_Central/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "602ac8dfb8e7d81b94a0de8d7912154d12c3ad31ded8ffcc5ebfbf6575246313",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.1/03_CENT_Central/test_true_denorm.npy": {
+    "bytes": 34448,
+    "sha256": "a502b96b219fcd4df4cd20a6236ae425cc04c3b8e34ef3c68ff73a5d51531c32",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.1/05_SE_Southeast/config.json": {
+    "bytes": 935,
+    "sha256": "7e1cca2e2d98a3945d6382786756a244d17b91371d492cb053d72d1397173164",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.1/05_SE_Southeast/feature_mean.npy": {
+    "bytes": 4824,
+    "sha256": "be222caa7c27d379c1d57f4102a4c7511be2d54c0ab2c3af177f81daeb88ee2e",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.1/05_SE_Southeast/feature_std.npy": {
+    "bytes": 4824,
+    "sha256": "ac59f18f44d13db88ce8c9610c1d588702756761d68330d76112bb234147cc16",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.1/05_SE_Southeast/model.pkl": {
+    "bytes": 56031180,
+    "sha256": "ef4f79f1f27b60f7bedccac5b91a5bf9da3c4d6c6d196dda98050333dbffd10f",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.1/05_SE_Southeast/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "584de58370f5b4cc62fadd09c7d6c8e21801d0881c1ca923710b42dc273b20ff",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.1/05_SE_Southeast/test_true_denorm.npy": {
+    "bytes": 34448,
+    "sha256": "15c2e8049a45effb65c978ef22a3360474d0593c4b82c410041841f39383526d",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.2/02_TEN_Tennessee/config.json": {
+    "bytes": 950,
+    "sha256": "e7901e96b4568888f618bc6383f70318919d1726c4275091eaabe6342b88bfa0",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.2/02_TEN_Tennessee/feature_mean.npy": {
+    "bytes": 4824,
+    "sha256": "02b04af8c842b022aa5d88f353bfdb19e9b9bff91e987aadfab5160c5a904c2c",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.2/02_TEN_Tennessee/feature_std.npy": {
+    "bytes": 4824,
+    "sha256": "381a41e461b7f84d3e96182ebce0d181954b2ef1a282e61d49e31ffc50756bb0",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.2/02_TEN_Tennessee/model.pkl": {
+    "bytes": 51238817,
+    "sha256": "bce13a7f11faf3f3dab42669420d32ec1aa195bc1518366acfd553c7a7241e9e",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.2/02_TEN_Tennessee/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "92d0979ac4b8419d25b974fb9667e76bac8821a6c8ba499063eba02b6d957c68",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.2/02_TEN_Tennessee/test_true_denorm.npy": {
+    "bytes": 34448,
+    "sha256": "4b3f4679bcdc83c39f28643fbec9fae61b32347c4439477b1fd991e5d7549c62",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.2/03_CENT_Central/config.json": {
+    "bytes": 950,
+    "sha256": "25dca140af60d4cb7ecaf17db35291a59d8541057e7a3c9b2f2a8b498984f2f5",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.2/03_CENT_Central/feature_mean.npy": {
+    "bytes": 4824,
+    "sha256": "59b455546ea37a0e0ee5ce2021165d5eea94be9997f4bbbfc4c8c077c37dc589",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.2/03_CENT_Central/feature_std.npy": {
+    "bytes": 4824,
+    "sha256": "96fd4b9016dd608cb2edd15469355fdf2370661b5d0eef9e8a301df91bce4c8c",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.2/03_CENT_Central/model.pkl": {
+    "bytes": 51238943,
+    "sha256": "f7e237ff7daf4e9591ce66d9dbdb9e479d876031477a377dc33eac28daf1b55b",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.2/03_CENT_Central/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "6cdded02449be630b7e6dd48367398e3fa195cf5badac59508d3e61933c2921b",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.2/03_CENT_Central/test_true_denorm.npy": {
+    "bytes": 34448,
+    "sha256": "a502b96b219fcd4df4cd20a6236ae425cc04c3b8e34ef3c68ff73a5d51531c32",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.2/05_SE_Southeast/config.json": {
+    "bytes": 948,
+    "sha256": "e4646a8839d8c7e753189ee076c67d97d093cf49ae41b1b98ad5de7530462940",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.2/05_SE_Southeast/feature_mean.npy": {
+    "bytes": 4824,
+    "sha256": "be222caa7c27d379c1d57f4102a4c7511be2d54c0ab2c3af177f81daeb88ee2e",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.2/05_SE_Southeast/feature_std.npy": {
+    "bytes": 4824,
+    "sha256": "ac59f18f44d13db88ce8c9610c1d588702756761d68330d76112bb234147cc16",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.2/05_SE_Southeast/model.pkl": {
+    "bytes": 51238835,
+    "sha256": "0ad40c3f941cd83a2aa0f86d4d652805fa70656a3d6789aeef16b10b7f13c858",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.2/05_SE_Southeast/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "098d49179c282ac69a365188f4ace64df5ee45f3d5a59b8788fcae77cfeb3288",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.2/05_SE_Southeast/test_true_denorm.npy": {
+    "bytes": 34448,
+    "sha256": "15c2e8049a45effb65c978ef22a3360474d0593c4b82c410041841f39383526d",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.3/02_TEN_Tennessee/config.json": {
+    "bytes": 948,
+    "sha256": "5101234a1b7176b3aa59cdfa678db6864e62c7208a9e3c928d65d8f8a3f42e6b",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.3/02_TEN_Tennessee/feature_mean.npy": {
+    "bytes": 4824,
+    "sha256": "02b04af8c842b022aa5d88f353bfdb19e9b9bff91e987aadfab5160c5a904c2c",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.3/02_TEN_Tennessee/feature_std.npy": {
+    "bytes": 4824,
+    "sha256": "381a41e461b7f84d3e96182ebce0d181954b2ef1a282e61d49e31ffc50756bb0",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.3/02_TEN_Tennessee/model.pkl": {
+    "bytes": 58427350,
+    "sha256": "948e97e03d544ba4b74034963bacd3c8344e0d17950cf32361780825a4b788ee",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.3/02_TEN_Tennessee/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "00813df4df2e475ed43f1f785945bd7dbf9b5e1e390004118c35f4e826a135c3",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.3/02_TEN_Tennessee/test_true_denorm.npy": {
+    "bytes": 34448,
+    "sha256": "4b3f4679bcdc83c39f28643fbec9fae61b32347c4439477b1fd991e5d7549c62",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.3/03_CENT_Central/config.json": {
+    "bytes": 947,
+    "sha256": "d132c45ddac64e5510194e0dd656a9beb795cfa9c6398bd5d47f79f259e4d6f5",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.3/03_CENT_Central/feature_mean.npy": {
+    "bytes": 4824,
+    "sha256": "59b455546ea37a0e0ee5ce2021165d5eea94be9997f4bbbfc4c8c077c37dc589",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.3/03_CENT_Central/feature_std.npy": {
+    "bytes": 4824,
+    "sha256": "96fd4b9016dd608cb2edd15469355fdf2370661b5d0eef9e8a301df91bce4c8c",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.3/03_CENT_Central/model.pkl": {
+    "bytes": 57828433,
+    "sha256": "11596d143d4cd544ad24f39d854592a74bbc2606996f9dd53863dbc151f73c38",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.3/03_CENT_Central/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "5e8834676afa46dca0702bb7e0dd993e790ae8cd5024f6189aa97e9aac04283f",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.3/03_CENT_Central/test_true_denorm.npy": {
+    "bytes": 34448,
+    "sha256": "a502b96b219fcd4df4cd20a6236ae425cc04c3b8e34ef3c68ff73a5d51531c32",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.3/05_SE_Southeast/config.json": {
+    "bytes": 946,
+    "sha256": "e76a63c3968dfc1534e1357222a27cb3a1ef931d673bfda68c88afad18372816",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.3/05_SE_Southeast/feature_mean.npy": {
+    "bytes": 4824,
+    "sha256": "be222caa7c27d379c1d57f4102a4c7511be2d54c0ab2c3af177f81daeb88ee2e",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.3/05_SE_Southeast/feature_std.npy": {
+    "bytes": 4824,
+    "sha256": "ac59f18f44d13db88ce8c9610c1d588702756761d68330d76112bb234147cc16",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.3/05_SE_Southeast/model.pkl": {
+    "bytes": 56031180,
+    "sha256": "e1251a019aa95b889b140b2bb0d09ef1c3951f5440d3bb00d9341e2bab0dd3d4",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.3/05_SE_Southeast/test_prediction_denorm.npy": {
+    "bytes": 17288,
+    "sha256": "7fb8ad779c88e9df38d4ab56bb20046087730ef6ded0e29e1aae23fcd1fe2a90",
+    "data": false
+  },
+  "A4_replication/checkpoints/A4.3/05_SE_Southeast/test_true_denorm.npy": {
+    "bytes": 34448,
+    "sha256": "15c2e8049a45effb65c978ef22a3360474d0593c4b82c410041841f39383526d",
+    "data": false
+  },
+  "configs/best_exp_gate_configs_by_dataset.json": {
+    "bytes": 2926,
+    "sha256": "ad213f74e31bfeaf31acb722f419255aef0a3d153bec283a9cc7b648db736db6",
+    "data": false
+  },
+  "configs/best_full_model_hyperparameters_base_lstm.json": {
+    "bytes": 3144,
+    "sha256": "653e8656d1c2438b137da415cc618f4a5f067801e29e9ff9a0f33e0100a0c012",
+    "data": false
+  }
+}
